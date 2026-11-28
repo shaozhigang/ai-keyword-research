@@ -1,0 +1,266 @@
+{
+  "date": "2026-11-28",
+  "entries": [
+    {
+      "term": "Render Sandboxes: Give every agent its own machine. Starts in under a second",
+      "total_score": 26,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "进入验证池",
+      "product_direction": "面向 Agent 平台开发者的秒级隔离沙箱，每 Agent 独立机器环境，降低互相干扰与调试成本",
+      "suggested_headline": "Every AI Agent Gets Its Own Machine — Ready in Under a Second",
+      "target_users": [
+        "Agent 基础设施工程师",
+        "CI/CD 自动化团队",
+        "多租户 AI SaaS 创始团队"
+      ]
+    },
+    {
+      "term": "Cognition SWE-2.1: A long-horizon coding model with a 10x faster Ultrafast mode",
+      "total_score": 26,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "进入验证池",
+      "product_direction": "面向工程团队的超长上下文编码模型服务，强调 Ultrafast 模式下的稳定输出与可预期 API 成本",
+      "suggested_headline": "Long-Horizon Coding at 10x Speed — Without the Stability Tax",
+      "target_users": [
+        "平台工程负责人",
+        "AI 应用开发者",
+        "需要批量改码的企业团队"
+      ]
+    },
+    {
+      "term": "overads.io: Marketing and GTM that run while you sleep",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "RetainIQ: Know which customers need attention, why & what to do next",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "GrayPass: Verify who's in control before agents make sensitive actions",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Dex Telemetry: Open-source Datadog for analytics",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Tano: Korean vocabulary app that skips the words you know",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "NOVA: Development to deployment, and everything after.",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "airoom: An open-source control room for your Claude Code agents",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Microsoft-Decision-1.1: Microsoft's decision model: calibrated, 2x faster, now GA",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Microsoft's decision model: calibrated, 2x faster, now GA",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "1.1: Microsoft's decision model: calibrated, 2x faster, now GA",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "DearDarling: A couples messenger with a mutual friend, Pip",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Stacktrace: Real-time steering and guardrails for AI agents",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Render Sandboxes",
+      "total_score": 20,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 3,
+        "D5": 3,
+        "D6": 3
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "DearDarling",
+      "total_score": 20,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 3,
+        "D5": 3,
+        "D6": 3
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Cognition SWE-2.1",
+      "total_score": 20,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 3,
+        "D5": 3,
+        "D6": 3
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "2.1: A long",
+      "total_score": 20,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 3,
+        "D5": 3,
+        "D6": 3
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Slopie: A free 3D map of every ski resort, in your browser",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 1,
+        "D6": 5
+      },
+      "status": "继续观察"
+    }
+  ]
+}
