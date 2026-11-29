@@ -1,0 +1,253 @@
+{
+  "date": "2026-11-29",
+  "entries": [
+    {
+      "term": "When an AI agent makes a mistake in a database, what decides the damage?",
+      "total_score": 25,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "进入验证池",
+      "product_direction": "面向部署 AI Agent 的团队，在数据库写入前量化爆炸半径、自动分级风险并推荐回滚/审批策略",
+      "suggested_headline": "Know the Blast Radius Before Your AI Agent Touches Production Data",
+      "target_users": [
+        "平台与数据库工程师",
+        "AI Agent 应用开发者",
+        "企业安全与合规负责人"
+      ]
+    },
+    {
+      "term": "AWS Activate Credits: Credits that fuel your startup's next milestone",
+      "total_score": 24,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 5,
+        "D5": 5,
+        "D6": 3
+      },
+      "status": "进入验证池",
+      "product_direction": "帮助早期初创梳理 AWS Activate 额度申领路径、到期提醒与替代云成本方案的对照工具",
+      "suggested_headline": "Never Let AWS Activate Credits Expire Before Your Next Milestone",
+      "target_users": [
+        "Pre-seed/Seed 创始人",
+        "技术联合创始人",
+        "孵化器与加速器运营"
+      ]
+    },
+    {
+      "term": "Voice Cursor: Speak to your computer. It handles the rest",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Nashra: A Hub to productize your expertise",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Skillland: Agent skills, scored before you install them",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "IconJar 3: Every icon you own, in one searchable library on your Mac",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Yalqen Browser: An open-source Arc alternative built for developers",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "curlr: Fast, keyboard-first API client for macOS, Windows and Linux",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Bublr: Your very own home on the internet, newsletter included",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Aide: Minimalist Activity Monitor for Mac",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Munito AI: EU inference API for open models, private by default",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "ContentIn for Agents: Schedule LinkedIn posts from Claude or ChatGPT, free",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Nextcloud Office Desktop: Europe's open-source alternative to Microsoft Office",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Pulldog: All your PRs. In your pocket.",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 5,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+      "total_score": 23,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 5,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Earth Now: The real Earth, right now, as your Mac's wallpaper",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 1,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "DeskVac: A robot vacuum that tidies your Mac desktop",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 5,
+        "D5": 1,
+        "D6": 5
+      },
+      "status": "继续观察"
+    }
+  ]
+}
