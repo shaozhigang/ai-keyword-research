@@ -120433,6 +120433,8 @@
         "使用体验差，令人沮丧"
       ],
       "workarounds": [
+        "用临时 hack 绕过限制",
+        "转向自托管或其他部署平台",
         "手动逐步处理"
       ],
       "desired_features": []
@@ -120440,6 +120442,7 @@
     {
       "term": "Amazon Ergo: Amazon's open-weight coding AI at 400+ tokens/sec",
       "top_complaints": [
+        "定价过高，流量上来后成本飙升",
         "缺少关键功能或支持"
       ],
       "workarounds": [],
@@ -120451,14 +120454,17 @@
         "频繁出 bug，功能不稳定"
       ],
       "workarounds": [
-        "手动逐步处理"
+        "手动逐步处理",
+        "用临时 hack 绕过限制"
       ],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "Buildrship: Paste a link to launch in 30 seconds to an audience",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "使用体验差，令人沮丧"
       ],
       "workarounds": [
         "用临时 hack 绕过限制"
@@ -120470,7 +120476,9 @@
     {
       "term": "Crypto Attention Monitoring",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "频繁出 bug，功能不稳定",
+        "定价过高，流量上来后成本飙升",
+        "用户主动寻找替代方案"
       ],
       "workarounds": [
         "用临时 hack 绕过限制"
@@ -120480,8 +120488,7 @@
     {
       "term": "Crypto Attention Monitoring: Monitoring the situation just got easier",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持"
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [
         "用临时 hack 绕过限制"
@@ -120491,15 +120498,22 @@
     {
       "term": "GWork",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "缺少关键功能或支持",
+        "频繁出 bug，功能不稳定"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案",
+        "期望官方支持更多功能"
+      ]
     },
     {
       "term": "GWork: A safe way to bring AI to employees where they already work",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "缺少关键功能或支持",
+        "性能慢，响应延迟高"
       ],
       "workarounds": [],
       "desired_features": []
@@ -120508,15 +120522,20 @@
       "term": "Global Attention",
       "top_complaints": [
         "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持"
+        "定价过高，流量上来后成本飙升",
+        "扩展性差，大规模部署受限"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
       "desired_features": []
     },
     {
       "term": "Global Attention: Catch the stories moving the world.",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "难以控制输出，依赖精细 prompt",
+        "频繁出 bug，功能不稳定",
+        "使用体验差，令人沮丧"
       ],
       "workarounds": [],
       "desired_features": []
@@ -120524,7 +120543,7 @@
     {
       "term": "HobCrew",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -120532,7 +120551,7 @@
     {
       "term": "HobCrew: Ready",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -120540,7 +120559,7 @@
     {
       "term": "HobCrew: Ready-made AI crews for everyday routines",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -120551,35 +120570,50 @@
         "使用体验差，令人沮丧",
         "缺少关键功能或支持"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "用户用 Excel/表格手动处理",
+        "用临时 hack 绕过限制"
+      ],
       "desired_features": []
     },
     {
       "term": "Kanbanq: The task board for game teams, with bots as teammates",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "频繁出 bug，功能不稳定",
+        "使用体验差，令人沮丧"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "期望官方支持更多功能"
+      ]
     },
     {
       "term": "Landbase",
       "top_complaints": [
         "使用体验差，令人沮丧",
+        "缺少关键功能或支持",
         "定价过高，流量上来后成本飙升"
       ],
       "workarounds": [
-        "用户用 Excel/表格手动处理"
+        "用户用 Excel/表格手动处理",
+        "批量下载后拖拽迁移部署"
       ],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "Landbase: Go beyond web search with business data built for AI agents.",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
+        "缺少关键功能或支持",
+        "使用体验差，令人沮丧",
+        "频繁出 bug，功能不稳定"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
       "desired_features": []
     },
     {
@@ -120595,8 +120629,13 @@
       "top_complaints": [
         "缺少关键功能或支持"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "批量下载后拖拽迁移部署",
+        "改用其他工具/平台"
+      ],
+      "desired_features": [
+        "期望官方支持更多功能"
+      ]
     },
     {
       "term": "Next Gen Zaps by Zapier",
@@ -120605,21 +120644,27 @@
         "缺少关键功能或支持",
         "难以控制输出，依赖精细 prompt"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "批量下载后拖拽迁移部署"
+      ],
       "desired_features": []
     },
     {
       "term": "Next Gen Zaps by Zapier: Your agent builds the workflow. Zapier keeps it running.",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "频繁出 bug，功能不稳定",
+        "缺少关键功能或支持"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "批量下载后拖拽迁移部署",
+        "手动逐步处理"
+      ],
       "desired_features": []
     },
     {
       "term": "Offreel",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -120627,12 +120672,9 @@
     {
       "term": "Offreel: Instagram and YouTube without Reels and Shorts",
       "top_complaints": [
-        "使用体验差，令人沮丧"
+        "用户主动寻找替代方案"
       ],
-      "workarounds": [
-        "用临时 hack 绕过限制",
-        "改用其他工具/平台"
-      ],
+      "workarounds": [],
       "desired_features": []
     },
     {
@@ -120640,7 +120682,9 @@
       "top_complaints": [
         "缺少关键功能或支持"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "转向自托管或其他部署平台"
+      ],
       "desired_features": []
     },
     {
@@ -120654,18 +120698,21 @@
     {
       "term": "Phanera: Open-source AI personas that usability test your website",
       "top_complaints": [
-        "平台锁定，迁移困难"
+        "缺少关键功能或支持"
       ],
       "workarounds": [
-        "转向自托管或其他部署平台"
+        "转向自托管或其他部署平台",
+        "手动逐步处理"
       ],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案",
+        "希望增加更完善的功能"
+      ]
     },
     {
       "term": "Rebound",
       "top_complaints": [
-        "缺少关键功能或支持",
-        "使用体验差，令人沮丧"
+        "缺少关键功能或支持"
       ],
       "workarounds": [],
       "desired_features": []
@@ -120673,7 +120720,8 @@
     {
       "term": "Rebound: Listen live with friends, every song at the same second",
       "top_complaints": [
-        "使用体验差，令人沮丧"
+        "使用体验差，令人沮丧",
+        "缺少关键功能或支持"
       ],
       "workarounds": [],
       "desired_features": [
@@ -120683,28 +120731,29 @@
     {
       "term": "Software Factory Security",
       "top_complaints": [
-        "难以控制输出，依赖精细 prompt",
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [
-        "用户用 Excel/表格手动处理"
+        "手动逐步处理"
       ],
       "desired_features": []
     },
     {
       "term": "Software Factory Security: Access control for fleets of AI coding agents",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "搜索结果中未发现明确用户痛点"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "转向自托管或其他部署平台"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "Thrivea",
       "top_complaints": [
-        "缺少关键功能或支持",
-        "使用体验差，令人沮丧"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -120722,7 +120771,7 @@
     {
       "term": "Wellows 2.0",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "搜索结果中未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -120738,9 +120787,7 @@
     {
       "term": "Willow for Android",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "输出不稳定，结果不可预测",
-        "使用体验差，令人沮丧"
+        "搜索结果中未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -120748,13 +120795,9 @@
     {
       "term": "Willow for Android: Turn your voice into ready",
       "top_complaints": [
-        "缺少关键功能或支持",
-        "输出不稳定，结果不可预测",
-        "使用体验差，令人沮丧"
+        "缺少关键功能或支持"
       ],
-      "workarounds": [
-        "改用其他工具/平台"
-      ],
+      "workarounds": [],
       "desired_features": []
     },
     {
@@ -120764,17 +120807,22 @@
         "使用体验差，令人沮丧",
         "平台锁定，迁移困难"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "改用其他工具/平台"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "readywhen",
       "top_complaints": [
-        "使用体验差，令人沮丧",
-        "定价过高，流量上来后成本飙升"
+        "缺少关键功能或支持"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "readywhen: Your personal assistant on your phone",
