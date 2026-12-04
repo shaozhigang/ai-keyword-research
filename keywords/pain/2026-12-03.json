@@ -84620,7 +84620,7 @@
     {
       "term": "10x Designers",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84628,7 +84628,7 @@
     {
       "term": "10x Designers:",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84636,7 +84636,7 @@
     {
       "term": "10x Designers: ",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84645,18 +84645,23 @@
       "term": "AI Answers on Every Page:",
       "top_complaints": [
         "输出不稳定，结果不可预测",
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
+        "使用体验差，令人沮丧",
+        "缺少关键功能或支持"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "AI Notebook App",
       "top_complaints": [
-        "使用体验差，令人沮丧"
+        "使用体验差，令人沮丧",
+        "缺少关键功能或支持"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
       "desired_features": []
     },
     {
@@ -84665,6 +84670,7 @@
         "搜索结果中未发现明确用户痛点"
       ],
       "workarounds": [
+        "用户用 Excel/表格手动处理",
         "手动逐步处理"
       ],
       "desired_features": []
@@ -84675,6 +84681,7 @@
         "搜索结果中未发现明确用户痛点"
       ],
       "workarounds": [
+        "用户用 Excel/表格手动处理",
         "手动逐步处理"
       ],
       "desired_features": []
@@ -84682,24 +84689,33 @@
     {
       "term": "AI Writer",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "频繁出 bug，功能不稳定",
+        "用户主动寻找替代方案"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "用户用 Excel/表格手动处理",
+        "用临时 hack 绕过限制"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "AI Writer: Essay Email Writing",
       "top_complaints": [
         "使用体验差，令人沮丧",
+        "难以控制输出，依赖精细 prompt",
         "缺少关键功能或支持"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
       "desired_features": []
     },
     {
       "term": "AI Writer: Essay Email Writing:",
       "top_complaints": [
-        "输出不稳定，结果不可预测"
+        "缺少关键功能或支持"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84707,7 +84723,7 @@
     {
       "term": "AI Writer: Essay Email Writing: ",
       "top_complaints": [
-        "输出不稳定，结果不可预测"
+        "缺少关键功能或支持"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84719,13 +84735,15 @@
         "频繁出 bug，功能不稳定",
         "使用体验差，令人沮丧"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
       "desired_features": []
     },
     {
       "term": "AgentCrew:",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84733,7 +84751,7 @@
     {
       "term": "AgentCrew: ",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84741,9 +84759,7 @@
     {
       "term": "Amazon:",
       "top_complaints": [
-        "定价过高，流量上来后成本飙升",
-        "使用体验差，令人沮丧",
-        "难以控制输出，依赖精细 prompt"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84751,9 +84767,7 @@
     {
       "term": "Amazon: ",
       "top_complaints": [
-        "定价过高，流量上来后成本飙升",
-        "使用体验差，令人沮丧",
-        "难以控制输出，依赖精细 prompt"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84761,8 +84775,7 @@
     {
       "term": "AppStor",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84770,8 +84783,7 @@
     {
       "term": "AppStor:",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84779,8 +84791,7 @@
     {
       "term": "AppStor: ",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84788,29 +84799,43 @@
     {
       "term": "AppSumo.com",
       "top_complaints": [
-        "使用体验差，令人沮丧",
-        "频繁出 bug，功能不稳定"
+        "频繁出 bug，功能不稳定",
+        "使用体验差，令人沮丧"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "AppSumo.com:",
       "top_complaints": [
         "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
+        "使用体验差，令人沮丧",
+        "缺少关键功能或支持"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "AppSumo.com: ",
       "top_complaints": [
         "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
+        "使用体验差，令人沮丧",
+        "缺少关键功能或支持"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "Ask Bar",
@@ -84831,7 +84856,7 @@
     {
       "term": "Ask Bar: AI Answers on Every Page:",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84839,7 +84864,7 @@
     {
       "term": "Ask Bar: AI Answers on Every Page: ",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84847,16 +84872,17 @@
     {
       "term": "BodySherpa",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "搜索结果中未发现明确用户痛点"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
       "desired_features": []
     },
     {
       "term": "BodySherpa:",
       "top_complaints": [
-        "缺少关键功能或支持",
-        "难以维护，技术债快速累积"
+        "缺少关键功能或支持"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84864,8 +84890,7 @@
     {
       "term": "BodySherpa: ",
       "top_complaints": [
-        "缺少关键功能或支持",
-        "难以维护，技术债快速累积"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84873,32 +84898,38 @@
     {
       "term": "Break Me",
       "top_complaints": [
-        "使用体验差，令人沮丧"
+        "使用体验差，令人沮丧",
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "Break Me:",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "Break Me: ",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "Build:",
       "top_complaints": [
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84906,8 +84937,7 @@
     {
       "term": "Build: ",
       "top_complaints": [
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84926,7 +84956,7 @@
       "term": "Butter Scenes:",
       "top_complaints": [
         "使用体验差，令人沮丧",
-        "难以维护，技术债快速累积"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84935,7 +84965,7 @@
       "term": "Butter Scenes: ",
       "top_complaints": [
         "使用体验差，令人沮丧",
-        "难以维护，技术债快速累积"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84943,9 +84973,7 @@
     {
       "term": "Changing Concepts:",
       "top_complaints": [
-        "使用体验差，令人沮丧",
-        "频繁出 bug，功能不稳定",
-        "定价过高，流量上来后成本飙升"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -84953,15 +84981,7 @@
     {
       "term": "Chestr 🛍",
       "top_complaints": [
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Chestr 🛍:",
-      "top_complaints": [
-        "缺少关键功能或支持"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [
         "导出再导入的复制粘贴流程"
@@ -84969,9 +84989,17 @@
       "desired_features": []
     },
     {
+      "term": "Chestr 🛍:",
+      "top_complaints": [
+        "搜索结果中未发现明确用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
       "term": "Chestr 🛍: ",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "学习曲线陡峭，上手困难"
       ],
       "workarounds": [
         "导出再导入的复制粘贴流程"
@@ -84997,7 +85025,8 @@
     {
       "term": "Dinnerfy: ",
       "top_complaints": [
-        "使用体验差，令人沮丧"
+        "用户主动寻找替代方案",
+        "定价过高，流量上来后成本飙升"
       ],
       "workarounds": [],
       "desired_features": []
@@ -85005,8 +85034,7 @@
     {
       "term": "Duolingo",
       "top_complaints": [
-        "使用体验差，令人沮丧",
-        "频繁出 bug，功能不稳定"
+        "缺少关键功能或支持"
       ],
       "workarounds": [],
       "desired_features": []
@@ -85014,9 +85042,7 @@
     {
       "term": "Duolingo:",
       "top_complaints": [
-        "定价过高，流量上来后成本飙升",
-        "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持"
+        "搜索结果中未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -85024,673 +85050,7 @@
     {
       "term": "Duolingo: ",
       "top_complaints": [
-        "定价过高，流量上来后成本飙升",
-        "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "EnchantedPages.Ai",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "EnchantedPages.Ai:",
-      "top_complaints": [
-        "概述 功能特性 定价方案 常见问题 替代工具 相关资讯 更多信息"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "EnchantedPages.Ai: ",
-      "top_complaints": [
-        "概述 功能特性 定价方案 常见问题 替代工具 相关资讯 更多信息"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Essay Email Writing",
-      "top_complaints": [
-        "使用体验差，令人沮丧"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Essay Email Writing:",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Etsy",
-      "top_complaints": [
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持",
-        "性能慢，响应延迟高"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Etsy:",
-      "top_complaints": [
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持",
-        "性能慢，响应延迟高"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Etsy: ",
-      "top_complaints": [
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Faircado",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Faircado:",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Faircado: ",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Finch Browser Extension",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "性能慢，响应延迟高"
-      ],
-      "workarounds": [
-        "手动逐步处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Finch Browser Extension:",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "性能慢，响应延迟高"
-      ],
-      "workarounds": [
-        "手动逐步处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Finch Browser Extension: ",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "性能慢，响应延迟高"
-      ],
-      "workarounds": [
-        "手动逐步处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Flex AI",
-      "top_complaints": [
-        "使用体验差，令人沮丧",
-        "平台锁定，迁移困难"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Flex AI: Your AI Personal Trainer",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [
-        "手动逐步处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Flex AI: Your AI Personal Trainer:",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [
-        "手动逐步处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Flex AI: Your AI Personal Trainer: ",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [
-        "手动逐步处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Framer AI workflows",
-      "top_complaints": [
-        "定价过高，流量上来后成本飙升",
-        "扩展性差，大规模部署受限",
-        "使用体验差，令人沮丧"
-      ],
-      "workarounds": [
-        "用户用 Excel/表格手动处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Framer AI workflows:",
-      "top_complaints": [
-        "定价过高，流量上来后成本飙升",
-        "频繁出 bug，功能不稳定",
-        "扩展性差，大规模部署受限"
-      ],
-      "workarounds": [
-        "用户用 Excel/表格手动处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Framer AI workflows: ",
-      "top_complaints": [
-        "定价过高，流量上来后成本飙升",
-        "频繁出 bug，功能不稳定",
-        "扩展性差，大规模部署受限"
-      ],
-      "workarounds": [
-        "用户用 Excel/表格手动处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Fynd",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持",
-        "使用体验差，令人沮丧"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Fynd:",
-      "top_complaints": [
-        "缺少关键功能或支持",
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Fynd: ",
-      "top_complaints": [
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Growth.Design Case Studies",
-      "top_complaints": [
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [
-        "用临时 hack 绕过限制"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Growth.Design Case Studies:",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [
-        "用户用 Excel/表格手动处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Growth.Design Case Studies: ",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [
-        "用户用 Excel/表格手动处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Honey:",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Honey: ",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "JavaScript.com",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "JavaScript.com:",
-      "top_complaints": [
-        "使用体验差，令人沮丧",
-        "频繁出 bug，功能不稳定",
-        "输出不稳定，结果不可预测"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "JavaScript.com: ",
-      "top_complaints": [
-        "使用体验差，令人沮丧",
-        "频繁出 bug，功能不稳定",
-        "输出不稳定，结果不可预测"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Learn.xyz",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Learn.xyz:",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Learn.xyz: ",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Lexie",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧",
-        "定价过高，流量上来后成本飙升"
-      ],
-      "workarounds": [
-        "用临时 hack 绕过限制"
-      ],
-      "desired_features": [
-        "希望增加更完善的功能"
-      ]
-    },
-    {
-      "term": "Lexie:",
-      "top_complaints": [
-        "使用体验差，令人沮丧",
-        "频繁出 bug，功能不稳定",
-        "学习曲线陡峭，上手困难"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Lexie: ",
-      "top_complaints": [
-        "使用体验差，令人沮丧",
-        "频繁出 bug，功能不稳定",
-        "学习曲线陡峭，上手困难"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Life-Changing Concepts",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Life-Changing Concepts:",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Life-Changing Concepts: ",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Listadum",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [
-        "用户用 Excel/表格手动处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Listadum:",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Listadum: ",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Logseq",
-      "top_complaints": [
-        "使用体验差，令人沮丧",
-        "性能慢，响应延迟高"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Logseq:",
-      "top_complaints": [
-        "使用体验差，令人沮丧",
-        "性能慢，响应延迟高"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Logseq: ",
-      "top_complaints": [
-        "使用体验差，令人沮丧",
-        "性能慢，响应延迟高"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Lolli",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [
-        "手动逐步处理"
-      ],
-      "desired_features": [
-        "期望官方支持更多功能",
-        "在寻找更好的工具方案"
-      ]
-    },
-    {
-      "term": "Lolli:",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Lolli: ",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Marginof.com",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Marginof.com:",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Marginof.com: ",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Maven",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "性能慢，响应延迟高",
-        "使用体验差，令人沮丧"
-      ],
-      "workarounds": [
-        "手动逐步处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Maven:",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Maven: ",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Meander",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "难以维护，技术债快速累积"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Meander:",
-      "top_complaints": [
-        "定价过高，流量上来后成本飙升"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Meander: ",
-      "top_complaints": [
-        "定价过高，流量上来后成本飙升"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Mini Course Generator",
-      "top_complaints": [
-        "定价过高，流量上来后成本飙升",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [],
-      "desired_features": [
-        "在寻找更好的工具方案"
-      ]
-    },
-    {
-      "term": "Mini Course Generator:",
-      "top_complaints": [
-        "定价过高，流量上来后成本飙升",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [],
-      "desired_features": [
-        "在寻找更好的工具方案"
-      ]
-    },
-    {
-      "term": "Mini Course Generator: ",
-      "top_complaints": [
-        "定价过高，流量上来后成本飙升",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [],
-      "desired_features": [
-        "在寻找更好的工具方案"
-      ]
-    },
-    {
-      "term": "NodeLand",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "NodeLand:",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "难以控制输出，依赖精细 prompt",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "NodeLand: ",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "难以控制输出，依赖精细 prompt",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "OpenAI Cookbook",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "OpenAI Cookbook:",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "OpenAI Cookbook: ",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Outdone",
-      "top_complaints": [
-        "使用体验差，令人沮丧"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Outdone:",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Outdone: ",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -85720,7 +85080,373 @@
       "desired_features": []
     },
     {
-      "term": "PinMy",
+      "term": "EnchantedPages.Ai",
+      "top_complaints": [
+        "搜索结果中未发现明确用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "EnchantedPages.Ai:",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "EnchantedPages.Ai: ",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Essay Email Writing",
+      "top_complaints": [
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [],
+      "desired_features": [
+        "需要更多导出格式"
+      ]
+    },
+    {
+      "term": "Essay Email Writing:",
+      "top_complaints": [
+        "输出不稳定，结果不可预测",
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Etsy",
+      "top_complaints": [
+        "使用体验差，令人沮丧",
+        "频繁出 bug，功能不稳定",
+        "输出不稳定，结果不可预测"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Etsy:",
+      "top_complaints": [
+        "使用体验差，令人沮丧",
+        "频繁出 bug，功能不稳定",
+        "输出不稳定，结果不可预测"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Etsy: ",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Faircado",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Faircado:",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Faircado: ",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Finch Browser Extension",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "性能慢，响应延迟高"
+      ],
+      "workarounds": [
+        "手动逐步处理"
+      ],
+      "desired_features": [
+        "希望增加更完善的功能"
+      ]
+    },
+    {
+      "term": "Finch Browser Extension:",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "性能慢，响应延迟高"
+      ],
+      "workarounds": [
+        "手动逐步处理"
+      ],
+      "desired_features": [
+        "希望增加更完善的功能"
+      ]
+    },
+    {
+      "term": "Finch Browser Extension: ",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "性能慢，响应延迟高"
+      ],
+      "workarounds": [
+        "手动逐步处理"
+      ],
+      "desired_features": [
+        "希望增加更完善的功能"
+      ]
+    },
+    {
+      "term": "Flex AI",
+      "top_complaints": [
+        "缺少关键功能或支持",
+        "使用体验差，令人沮丧",
+        "平台锁定，迁移困难"
+      ],
+      "workarounds": [
+        "改用其他工具/平台"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Flex AI: Your AI Personal Trainer",
+      "top_complaints": [
+        "缺少关键功能或支持",
+        "频繁出 bug，功能不稳定",
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [
+        "手动逐步处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Flex AI: Your AI Personal Trainer:",
+      "top_complaints": [
+        "缺少关键功能或支持",
+        "频繁出 bug，功能不稳定",
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [
+        "手动逐步处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Flex AI: Your AI Personal Trainer: ",
+      "top_complaints": [
+        "缺少关键功能或支持",
+        "频繁出 bug，功能不稳定",
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [
+        "手动逐步处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Framer AI workflows",
+      "top_complaints": [
+        "定价过高，流量上来后成本飙升",
+        "使用体验差，令人沮丧",
+        "扩展性差，大规模部署受限"
+      ],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Framer AI workflows:",
+      "top_complaints": [
+        "定价过高，流量上来后成本飙升",
+        "使用体验差，令人沮丧",
+        "扩展性差，大规模部署受限"
+      ],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Fynd",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定"
+      ],
+      "workarounds": [
+        "改用其他工具/平台"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Fynd:",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "缺少关键功能或支持",
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [
+        "改用其他工具/平台"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Fynd: ",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Growth.Design Case Studies",
+      "top_complaints": [
+        "难以控制输出，依赖精细 prompt"
+      ],
+      "workarounds": [
+        "用临时 hack 绕过限制"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Growth.Design Case Studies: ",
+      "top_complaints": [
+        "搜索结果中未发现明确用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Framer AI workflows: ",
+      "top_complaints": [
+        "定价过高，流量上来后成本飙升",
+        "扩展性差，大规模部署受限",
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Honey:",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "JavaScript.com",
+      "top_complaints": [
+        "使用体验差，令人沮丧",
+        "频繁出 bug，功能不稳定",
+        "平台锁定，迁移困难"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Honey: ",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "JavaScript.com:",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [
+        "用临时 hack 绕过限制"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Learn.xyz",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "JavaScript.com: ",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [
+        "用临时 hack 绕过限制"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Learn.xyz:",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定"
+      ],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Lexie",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "使用体验差，令人沮丧",
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [],
+      "desired_features": [
+        "希望增加更完善的功能",
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Learn.xyz: ",
       "top_complaints": [
         "频繁出 bug，功能不稳定"
       ],
@@ -85730,75 +85456,39 @@
       ]
     },
     {
-      "term": "PinMy:",
+      "term": "Lexie:",
       "top_complaints": [
-        "Tavily 限流，暂无法获取用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "PinMy: ",
+      "term": "Life-Changing Concepts",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Primeb.io",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Primeb.io:",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Primeb.io: ",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Software Prices by Vendr",
-      "top_complaints": [
-        "定价过高，流量上来后成本飙升",
-        "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Software Prices by Vendr:",
-      "top_complaints": [
-        "缺少关键功能或支持",
         "频繁出 bug，功能不稳定"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "Software Prices by Vendr: ",
+      "term": "Lexie: ",
       "top_complaints": [
-        "缺少关键功能或支持",
-        "频繁出 bug，功能不稳定"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "Spiritory",
+      "term": "Life-Changing Concepts:",
+      "top_complaints": [
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Listadum",
       "top_complaints": [
         "搜索结果中未发现明确用户痛点"
       ],
@@ -85808,9 +85498,340 @@
       "desired_features": []
     },
     {
-      "term": "Spiritory:",
+      "term": "Life-Changing Concepts: ",
+      "top_complaints": [
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Listadum:",
+      "top_complaints": [
+        "用户主动寻找替代方案",
+        "定价过高，流量上来后成本飙升"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Logseq",
+      "top_complaints": [
+        "使用体验差，令人沮丧",
+        "性能慢，响应延迟高",
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [
+        "用临时 hack 绕过限制",
+        "批量下载后拖拽迁移部署"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Listadum: ",
+      "top_complaints": [
+        "用户主动寻找替代方案",
+        "定价过高，流量上来后成本飙升"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Logseq:",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Lolli",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "定价过高，流量上来后成本飙升",
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [
+        "手动逐步处理"
+      ],
+      "desired_features": [
+        "期望官方支持更多功能",
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Logseq: ",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Lolli:",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Marginof.com",
       "top_complaints": [
         "搜索结果中未发现明确用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Lolli: ",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Marginof.com:",
+      "top_complaints": [
+        "搜索结果中未发现明确用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Maven",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "缺少关键功能或支持",
+        "难以维护，技术债快速累积"
+      ],
+      "workarounds": [
+        "用临时 hack 绕过限制",
+        "转向自托管或其他部署平台",
+        "手动逐步处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Marginof.com: ",
+      "top_complaints": [
+        "搜索结果中未发现明确用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Maven:",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定"
+      ],
+      "workarounds": [
+        "转向自托管或其他部署平台"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Meander",
+      "top_complaints": [
+        "难以维护，技术债快速累积",
+        "频繁出 bug，功能不稳定",
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [
+        "改用其他工具/平台"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Maven: ",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定"
+      ],
+      "workarounds": [
+        "转向自托管或其他部署平台"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Meander:",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Mini Course Generator",
+      "top_complaints": [
+        "缺少关键功能或支持",
+        "定价过高，流量上来后成本飙升",
+        "输出不稳定，结果不可预测"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Meander: ",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Mini Course Generator:",
+      "top_complaints": [
+        "缺少关键功能或支持",
+        "定价过高，流量上来后成本飙升"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "NodeLand",
+      "top_complaints": [
+        "缺少关键功能或支持",
+        "频繁出 bug，功能不稳定"
+      ],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Mini Course Generator: ",
+      "top_complaints": [
+        "缺少关键功能或支持",
+        "定价过高，流量上来后成本飙升"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "OpenAI Cookbook:",
+      "top_complaints": [
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "OpenAI Cookbook: ",
+      "top_complaints": [
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Outdone",
+      "top_complaints": [
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "Outdone: ",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "PinMy",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定"
+      ],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "PinMy:",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "PinMy: ",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Primeb.io:",
+      "top_complaints": [
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Primeb.io: ",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Software Prices by Vendr",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "定价过高，流量上来后成本飙升",
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Software Prices by Vendr:",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Software Prices by Vendr: ",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Spiritory",
+      "top_complaints": [
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Spiritory:",
+      "top_complaints": [
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -85818,7 +85839,7 @@
     {
       "term": "Spiritory: ",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -85826,63 +85847,87 @@
     {
       "term": "Tourly Immersive Audio Guide",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "希望增加更完善的功能"
+      ]
     },
     {
       "term": "Tourly Immersive Audio Guide:",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "希望增加更完善的功能"
+      ]
     },
     {
       "term": "Tourly Immersive Audio Guide: ",
       "top_complaints": [
-        "Tavily 限流，暂无法获取用户痛点"
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "希望增加更完善的功能"
+      ]
     },
     {
       "term": "Tykr Mobile App (iOS and Android)",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "频繁出 bug，功能不稳定",
+        "缺少关键功能或支持"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "Tykr Mobile App (iOS and Android):",
       "top_complaints": [
-        "Tavily 限流，暂无法获取用户痛点"
+        "频繁出 bug，功能不稳定",
+        "缺少关键功能或支持"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "Tykr Mobile App (iOS and Android): ",
       "top_complaints": [
-        "Tavily 限流，暂无法获取用户痛点"
+        "频繁出 bug，功能不稳定",
+        "缺少关键功能或支持"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "Water Out Of Speaker",
       "top_complaints": [
-        "Tavily 限流，暂无法获取用户痛点"
+        "使用体验差，令人沮丧"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "批量下载后拖拽迁移部署"
+      ],
       "desired_features": []
     },
     {
       "term": "Water Out Of Speaker:",
       "top_complaints": [
-        "使用体验差，令人沮丧"
+        "使用体验差，令人沮丧",
+        "平台锁定，迁移困难"
       ],
       "workarounds": [
         "批量下载后拖拽迁移部署"
@@ -85892,7 +85937,8 @@
     {
       "term": "Water Out Of Speaker: ",
       "top_complaints": [
-        "使用体验差，令人沮丧"
+        "使用体验差，令人沮丧",
+        "平台锁定，迁移困难"
       ],
       "workarounds": [
         "批量下载后拖拽迁移部署"
@@ -85900,22 +85946,10 @@
       "desired_features": []
     },
     {
-      "term": "Whatnot",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
-      ],
-      "workarounds": [],
-      "desired_features": [
-        "在寻找更好的工具方案"
-      ]
-    },
-    {
       "term": "Whatnot:",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持"
+        "用户主动寻找替代方案",
+        "定价过高，流量上来后成本飙升"
       ],
       "workarounds": [],
       "desired_features": []
@@ -85923,18 +85957,8 @@
     {
       "term": "Whatnot: ",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Wikipedia",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
+        "用户主动寻找替代方案",
+        "定价过高，流量上来后成本飙升"
       ],
       "workarounds": [],
       "desired_features": []
@@ -85942,16 +85966,7 @@
     {
       "term": "Wikipedia:",
       "top_complaints": [
-        "Tavily 限流，暂无法获取用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Wikipedia: ",
-      "top_complaints": [
-        "难以控制输出，依赖精细 prompt",
-        "缺少关键功能或支持"
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [],
       "desired_features": []
@@ -85961,23 +85976,17 @@
       "top_complaints": [
         "频繁出 bug，功能不稳定"
       ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "X Detector:",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
+      "workarounds": [
+        "手动逐步处理"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
-      "term": "X Detector: ",
+      "term": "Wikipedia: ",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [],
       "desired_features": []
@@ -85986,6 +85995,16 @@
       "term": "Yestoday",
       "top_complaints": [
         "搜索结果中未发现明确用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "X Detector: ",
+      "top_complaints": [
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -85999,6 +86018,18 @@
       "desired_features": []
     },
     {
+      "term": "Your AI Personal Trainer:",
+      "top_complaints": [
+        "搜索结果中未发现明确用户痛点"
+      ],
+      "workarounds": [
+        "用户用 Excel/表格手动处理",
+        "用临时 hack 绕过限制",
+        "手动逐步处理"
+      ],
+      "desired_features": []
+    },
+    {
       "term": "Yestoday: ",
       "top_complaints": [
         "频繁出 bug，功能不稳定"
@@ -86007,25 +86038,11 @@
       "desired_features": []
     },
     {
-      "term": "Your AI Personal Trainer:",
-      "top_complaints": [
-        "Tavily 限流，暂无法获取用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
       "term": "radd.",
       "top_complaints": [
-        "Tavily 限流，暂无法获取用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "radd.:",
-      "top_complaints": [
-        "Tavily 限流，暂无法获取用户痛点"
+        "缺少关键功能或支持",
+        "输出不稳定，结果不可预测",
+        "使用体验差，令人沮丧"
       ],
       "workarounds": [],
       "desired_features": []
@@ -86033,7 +86050,104 @@
     {
       "term": "radd.: ",
       "top_complaints": [
+        "用户主动寻找替代方案",
+        "缺少关键功能或支持",
+        "频繁出 bug，功能不稳定"
+      ],
+      "workarounds": [
+        "用临时 hack 绕过限制"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "radd.:",
+      "top_complaints": [
+        "用户主动寻找替代方案",
+        "缺少关键功能或支持",
+        "频繁出 bug，功能不稳定"
+      ],
+      "workarounds": [
+        "用临时 hack 绕过限制"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Growth.Design Case Studies:",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "NodeLand:",
+      "top_complaints": [
         "缺少关键功能或支持"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "NodeLand: ",
+      "top_complaints": [
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "OpenAI Cookbook",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "使用体验差，令人沮丧"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Outdone:",
+      "top_complaints": [
+        "用户主动寻找替代方案"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Primeb.io",
+      "top_complaints": [
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Whatnot",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "使用体验差，令人沮丧",
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [
+        "批量下载后拖拽迁移部署"
+      ],
+      "desired_features": []
+    },
+    {
+      "term": "Wikipedia",
+      "top_complaints": [
+        "频繁出 bug，功能不稳定",
+        "输出不稳定，结果不可预测",
+        "缺少关键功能或支持"
+      ],
+      "workarounds": [],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
+    },
+    {
+      "term": "X Detector:",
+      "top_complaints": [
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
