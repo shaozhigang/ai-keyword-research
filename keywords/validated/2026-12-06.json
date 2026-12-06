@@ -2,1002 +2,12 @@
   "date": "2026-12-06",
   "entries": [
     {
-      "term": "Canva",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向中小企业与创作者的可控设计工作流，用更透明的定价与轻量协作替代模板臃肿的主流设计套件",
-      "suggested_headline": "Design Without the Bloat — Predictable Pricing, Faster Team Flows",
-      "target_users": [
-        "中小企业市场团队",
-        "自由职业设计师",
-        "教育/非营利运营"
-      ]
-    },
-    {
       "term": "Gamma",
-      "total_score": 24,
+      "total_score": 22,
       "scores": {
         "D1": 5,
-        "D2": 3,
+        "D2": 1,
         "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向创始人与销售团队的 AI 演示文稿工具，强调可编辑结构与稳定导出，减少随机版式与频繁故障",
-      "suggested_headline": "AI Decks You Can Actually Edit — Stable Slides, Not Random Layouts",
-      "target_users": [
-        "早期创始人",
-        "销售与市场负责人",
-        "顾问与培训师"
-      ]
-    },
-    {
-      "term": "Alloy",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向运营与增长团队的轻量自动化/集成平台，用可预测计费与可视化流程替代成本随流量飙升的工具",
-      "suggested_headline": "Automations That Scale Without Surprise Bills",
-      "target_users": [
-        "RevOps 团队",
-        "一人运营",
-        "SaaS 增长负责人"
-      ]
-    },
-    {
-      "term": "Pitch",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向融资与销售团队的演示协作套件，解决功能缺口、协作不稳定与被迫切换平台的痛点",
-      "suggested_headline": "Pitch Decks That Stay On-Brand — Reliable Collaboration for Teams",
-      "target_users": [
-        "VC/创始人",
-        "企业销售团队",
-        "代理商策略组"
-      ]
-    },
-    {
-      "term": "Cello:",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向 PLG SaaS 的内嵌推荐与联盟增长层，提供可审计的奖励结算与稳定 SDK，减少集成故障",
-      "suggested_headline": "Embed Referrals in Your SaaS — Without Broken Payouts",
-      "target_users": [
-        "SaaS 产品经理",
-        "增长黑客",
-        "开发者倡导团队"
-      ]
-    },
-    {
-      "term": "Cello",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向 PLG SaaS 的内嵌推荐与联盟增长层，提供可审计的奖励结算与稳定 SDK，减少集成故障",
-      "suggested_headline": "Embed Referrals in Your SaaS — Without Broken Payouts",
-      "target_users": [
-        "SaaS 产品经理",
-        "增长黑客",
-        "开发者倡导团队"
-      ]
-    },
-    {
-      "term": "Cello: ",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向 PLG SaaS 的内嵌推荐与联盟增长层，提供可审计的奖励结算与稳定 SDK，减少集成故障",
-      "suggested_headline": "Embed Referrals in Your SaaS — Without Broken Payouts",
-      "target_users": [
-        "SaaS 产品经理",
-        "增长黑客",
-        "开发者倡导团队"
-      ]
-    },
-    {
-      "term": "ContentRadar:",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向一人内容团队的话题雷达与分发助手，自动聚合信号并生成可执行选题，减少手工监控",
-      "suggested_headline": "Catch Content Trends Early — Ship Before Everyone Else",
-      "target_users": [
-        "独立博主",
-        "B2B 内容营销",
-        "社群运营"
-      ]
-    },
-    {
-      "term": "ContentRadar: ",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向一人内容团队的话题雷达与分发助手，自动聚合信号并生成可执行选题，减少手工监控",
-      "suggested_headline": "Catch Content Trends Early — Ship Before Everyone Else",
-      "target_users": [
-        "独立博主",
-        "B2B 内容营销",
-        "社群运营"
-      ]
-    },
-    {
-      "term": "Public Commenting by Commented:",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向产品与设计团队的公开可评论原型层，把外部反馈收拢到单一线程，缩短调试与返工循环",
-      "suggested_headline": "Public Comments on Your Prototypes — Without Endless Debug Loops",
-      "target_users": [
-        "产品经理",
-        "UX 研究员",
-        "设计负责人"
-      ]
-    },
-    {
-      "term": "Public Commenting by Commented",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向产品与设计团队的公开可评论原型层，把外部反馈收拢到单一线程，缩短调试与返工循环",
-      "suggested_headline": "Public Comments on Your Prototypes — Without Endless Debug Loops",
-      "target_users": [
-        "产品经理",
-        "UX 研究员",
-        "设计负责人"
-      ]
-    },
-    {
-      "term": "Public Commenting by Commented: ",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向产品与设计团队的公开可评论原型层，把外部反馈收拢到单一线程，缩短调试与返工循环",
-      "suggested_headline": "Public Comments on Your Prototypes — Without Endless Debug Loops",
-      "target_users": [
-        "产品经理",
-        "UX 研究员",
-        "设计负责人"
-      ]
-    },
-    {
-      "term": "KREV:",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向创作者的品牌叙事/演示构建工具，聚焦编辑稳定性与模板完整度，避免中途崩溃与功能缺失",
-      "suggested_headline": "Build Brand Stories Faster — A Creative Tool That Stays Stable",
-      "target_users": [
-        "品牌设计师",
-        "独立创作者",
-        "小型代理机构"
-      ]
-    },
-    {
-      "term": "ClassPoint:",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向 K12 与高校讲师的课堂互动层，在现有幻灯片内嵌入测验与参与功能，降低上手成本并控制订阅定价",
-      "suggested_headline": "Interactive Lessons Inside PowerPoint — Simple for Teachers, Fair Pricing",
-      "target_users": [
-        "中小学教师",
-        "大学讲师",
-        "企业培训师"
-      ]
-    },
-    {
-      "term": "ClassPoint: ",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向 K12 与高校讲师的课堂互动层，在现有幻灯片内嵌入测验与参与功能，降低上手成本并控制订阅定价",
-      "suggested_headline": "Interactive Lessons Inside PowerPoint — Simple for Teachers, Fair Pricing",
-      "target_users": [
-        "中小学教师",
-        "大学讲师",
-        "企业培训师"
-      ]
-    },
-    {
-      "term": "Premast:",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向市场与售前团队的演示模板与品牌套件，用可复用组件与稳定导出替代频繁出错的 AI 套壳工具",
-      "suggested_headline": "On-Brand Decks in Minutes — Templates That Don't Fall Apart",
-      "target_users": [
-        "市场运营",
-        "售前工程师",
-        "代理商客户团队"
-      ]
-    },
-    {
-      "term": "Premast: ",
-      "total_score": 24,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 5,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "进入验证池",
-      "product_direction": "面向市场与售前团队的演示模板与品牌套件，用可复用组件与稳定导出替代频繁出错的 AI 套壳工具",
-      "suggested_headline": "On-Brand Decks in Minutes — Templates That Don't Fall Apart",
-      "target_users": [
-        "市场运营",
-        "售前工程师",
-        "代理商客户团队"
-      ]
-    },
-    {
-      "term": "AWS Activate Credits:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "AWS Activate Credits: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Canva:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Canva: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Supademo 3.0:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Supademo 3.0",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Supademo 3.0: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Inrō AI",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "VC Boom:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "VC Boom",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "VC Boom: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Gamma:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Gamma: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Me.bot for iOS:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Me.bot for iOS",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Me.bot for iOS: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Alloy:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Alloy: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Cotera",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Pitch:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Pitch: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "ContentRadar",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Decktopus AI:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Decktopus AI",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Decktopus AI: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Chronicle",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "KREV",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "KREV: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Lero - Email Validator",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Email Validator:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Email Validator",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "iA Presenter:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "iA Presenter",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "iA Presenter: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "ClassPoint",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Premast",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "DeckLinks:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "DeckLinks",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "DeckLinks: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "TurboAnimator for Google Slides:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "TurboAnimator for Google Slides",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "TurboAnimator for Google Slides: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Beautiful.ai:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Beautiful.ai",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Beautiful.ai: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Sendsteps.ai:",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Sendsteps.ai",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Sendsteps.ai: ",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Boom video",
-      "total_score": 22,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 3,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-      "total_score": 21,
-      "scores": {
-        "D1": 5,
-        "D2": 5,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Can GUI Grounding Match Human Efficiency?",
-      "total_score": 21,
-      "scores": {
-        "D1": 5,
-        "D2": 5,
-        "D3": 0,
         "D4": 3,
         "D5": 3,
         "D6": 5
@@ -1239,6 +249,32 @@
       "status": "继续观察"
     },
     {
+      "term": "Video Diffusion Distillation",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Diffusion Distillation with",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Distillation with Distributional",
       "total_score": 21,
       "scores": {
@@ -1343,6 +379,71 @@
       "status": "继续观察"
     },
     {
+      "term": "USDCraft v2 Self-Improving",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "v2 Self-Improving Physics-Typed",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Self-Improving Physics-Typed",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Self-Improving Physics-Typed Programmatic",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Physics-Typed Programmatic",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Physics-Typed Programmatic Modeling",
       "total_score": 21,
       "scores": {
@@ -1421,6 +522,58 @@
       "status": "继续观察"
     },
     {
+      "term": "Agents via Evidence-Grounded",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "via Evidence-Grounded Agentic",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Evidence-Grounded Agentic",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Evidence-Grounded Agentic Post-Training",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
       "total_score": 21,
       "scores": {
@@ -1434,7 +587,59 @@
       "status": "继续观察"
     },
     {
+      "term": "Stateful Runtime Protection for Tool-Using Agents",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Signals, Not Verdicts: Stateful Runtime Protection for Tool",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Verdicts Stateful Runtime",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Stateful Runtime Protection",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Protection for Tool-Using",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -1486,6 +691,19 @@
       "status": "继续观察"
     },
     {
+      "term": "Target Asymmetry for Efficient Video Editing",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "and Accelerate Exploiting",
       "total_score": 21,
       "scores": {
@@ -1513,6 +731,19 @@
     },
     {
       "term": "Exploiting Source-Target Asymmetry",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Source-Target Asymmetry for",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -1681,6 +912,19 @@
       "status": "继续观察"
     },
     {
+      "term": "Can Coding Agents Fold Proteins on Their Own?",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Bench: Can Coding Agents Fold Proteins on Their Own?",
       "total_score": 21,
       "scores": {
@@ -1708,6 +952,19 @@
     },
     {
       "term": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Reliable Physical Intelligence via Scaling",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -1811,6 +1068,19 @@
       "status": "继续观察"
     },
     {
+      "term": "Time World Action Models in One GPU",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "SpecWAM Unlocking Real-Time",
       "total_score": 21,
       "scores": {
@@ -1825,6 +1095,45 @@
     },
     {
       "term": "Unlocking Real-Time World",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "GPU-Hour with Draft-and-Correct",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "with Draft-and-Correct Decoding",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Draft-and-Correct Decoding",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -1928,7 +1237,33 @@
       "status": "继续观察"
     },
     {
+      "term": "Time Scene Memory for Feed",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Forward Dynamic Urban Reconstruction",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "TTT-Drive Test-Time Scene",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -2149,6 +1484,58 @@
       "status": "继续观察"
     },
     {
+      "term": "Generation through Forward-Inverse",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "through Forward-Inverse Agreement",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Forward-Inverse Agreement",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Probabilistic Transformers for Generative Models",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Probabilistic Transformers",
       "total_score": 21,
       "scores": {
@@ -2201,6 +1588,58 @@
       "status": "继续观察"
     },
     {
+      "term": "Language Models Are Fast Self",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Checking Pointing Decision Models",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Small Vision-Language Models",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Vision-Language Models Are",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Fast Self-Checking Pointing",
       "total_score": 21,
       "scores": {
@@ -2240,7 +1679,33 @@
       "status": "继续观察"
     },
     {
+      "term": "Programmatic Multimodal Memory",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Learning to Read Long Videos with Code",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Multimodal Memory Learning",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -2293,6 +1758,19 @@
     },
     {
       "term": "Efficient Feature Caching for Diffusion Acceleration",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "LiteCa Memory-Efficient Feature",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -2513,7 +1991,33 @@
       "status": "继续观察"
     },
     {
+      "term": "Efficiently Post-Training",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Efficiently Post-Training Terminal",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Post-Training Terminal Agents",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -2540,6 +2044,19 @@
     },
     {
       "term": "size Discovery and Representation of Atomic Propositions",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Variable-size Discovery and",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -2656,7 +2173,98 @@
       "status": "继续观察"
     },
     {
+      "term": "Side-Decoupled Language-Image Pre-Training",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "What and Where: Side",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Where Side-Decoupled Language-Image",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Side-Decoupled Language-Image",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Language-Image Pre-Training",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Diffusion-Based View Synthesis Revisited",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Based View Synthesis Revisited",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Diffusion-Based View Synthesis",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -2722,6 +2330,19 @@
     },
     {
       "term": "Configurable Environment for",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Environment for Long-Horizon",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -2865,6 +2486,19 @@
     },
     {
       "term": "Shot Instruction Following with Unified Autoregressive Reasoning",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "SageVLA-A2 Zero-Shot Instruction",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -3085,6 +2719,19 @@
       "status": "继续观察"
     },
     {
+      "term": "for Completing Full-Length",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Completing Full-Length AAA",
       "total_score": 21,
       "scores": {
@@ -3099,6 +2746,58 @@
     },
     {
       "term": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Reinforcing Creativity in Diffusion Generative Models",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Self-Reinforcing Creativity",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Self-Reinforcing Creativity in",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Diffusion Generative Models",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -3176,6 +2875,19 @@
       "status": "继续观察"
     },
     {
+      "term": "Product-Level World Models for Coding Agents",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Predict the Product, Not the Observation: Product",
       "total_score": 21,
       "scores": {
@@ -3189,7 +2901,59 @@
       "status": "继续观察"
     },
     {
+      "term": "Level World Models for Coding Agents",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "the Observation Product-Level",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Observation Product-Level",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Observation Product-Level World",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Product-Level World Models",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -3268,6 +3032,19 @@
     },
     {
       "term": "RoboDojo Technical Report",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "KnowinAgent-for-RoboDojo Technical",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -3371,6 +3148,19 @@
       "status": "继续观察"
     },
     {
+      "term": "Language Models in the Wild",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Campus Evaluating Embodied",
       "total_score": 21,
       "scores": {
@@ -3398,6 +3188,32 @@
     },
     {
       "term": "Embodied Spatial Reasoning",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Reasoning of Vision-Language",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Vision-Language Models in",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -3527,6 +3343,19 @@
       "status": "继续观察"
     },
     {
+      "term": "for Test-Time Reinforcement",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Test-Time Reinforcement Learning",
       "total_score": 21,
       "scores": {
@@ -3618,6 +3447,19 @@
       "status": "继续观察"
     },
     {
+      "term": "Discrete Diffusion Models",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models",
       "total_score": 21,
       "scores": {
@@ -3684,6 +3526,19 @@
     },
     {
       "term": "Training Heterogeneous Embodied",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Heterogeneous Embodied Models",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -3826,6 +3681,19 @@
       "status": "继续观察"
     },
     {
+      "term": "DStreamer Acceptance-Aligned",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "DStreamer Acceptance-Aligned Diffusion",
       "total_score": 21,
       "scores": {
@@ -3839,7 +3707,59 @@
       "status": "继续观察"
     },
     {
+      "term": "Acceptance-Aligned Diffusion",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Acceptance-Aligned Diffusion Streaming",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Streaming for High-Throughput",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "for High-Throughput Serving",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "High-Throughput Serving and",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -3943,6 +3863,58 @@
       "status": "继续观察"
     },
     {
+      "term": "A Rule-Grounded Vision-Language",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Rule-Grounded Vision-Language",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Rule-Grounded Vision-Language Model",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Vision-Language Model for",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
       "total_score": 21,
       "scores": {
@@ -3996,6 +3968,19 @@
     },
     {
       "term": "Beyond Correspondence Cross-View",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Correspondence Cross-View",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -4333,6 +4318,19 @@
       "status": "继续观察"
     },
     {
+      "term": "Pretraining for Text-to-Speech",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Native Draft Architectures for Speculative Decoding in the Coding Era",
       "total_score": 21,
       "scores": {
@@ -4424,6 +4422,19 @@
       "status": "继续观察"
     },
     {
+      "term": "Benchmarking Multimodal Agents",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Long-Horizon Modern Games",
       "total_score": 21,
       "scores": {
@@ -4438,6 +4449,19 @@
     },
     {
       "term": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Extracting Composable Skills via Weight-Space Editing",
       "total_score": 21,
       "scores": {
         "D1": 5,
@@ -4671,6 +4695,58 @@
       "status": "继续观察"
     },
     {
+      "term": "PhysGenHOI Physics-Conditioned",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "PhysGenHOI Physics-Conditioned Hand-Object",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Physics-Conditioned Hand-Object",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Physics-Conditioned Hand-Object Interaction",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Hand-Object Interaction Video",
       "total_score": 21,
       "scores": {
@@ -4879,6 +4955,45 @@
       "status": "继续观察"
     },
     {
+      "term": "2RO Local-Global Dual-Relation",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Local-Global Dual-Relation",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Local-Global Dual-Relation Reading",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Dual-Relation Reading Order",
       "total_score": 21,
       "scores": {
@@ -4983,6 +5098,19 @@
       "status": "继续观察"
     },
     {
+      "term": "Evidence-Centric Audiovisual",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Evidence-Centric Audiovisual Question",
       "total_score": 21,
       "scores": {
@@ -5048,85 +5176,124 @@
       "status": "继续观察"
     },
     {
+      "term": "A transductive framework for boosting zero",
+      "total_score": 21,
+      "scores": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "AWS Activate Credits:",
+      "total_score": 20,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 3,
+        "D5": 3,
+        "D6": 3
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "AWS Activate Credits: ",
+      "total_score": 20,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 3,
+        "D5": 3,
+        "D6": 3
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Canva",
+      "total_score": 20,
+      "scores": {
+        "D1": 5,
+        "D2": 1,
+        "D3": 5,
+        "D4": 3,
+        "D5": 3,
+        "D6": 3
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Supademo 3.0:",
+      "total_score": 20,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 3,
+        "D5": 3,
+        "D6": 3
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Supademo 3.0: ",
+      "total_score": 20,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 3,
+        "D5": 3,
+        "D6": 3
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "VC Boom:",
+      "total_score": 20,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 3,
+        "D5": 3,
+        "D6": 3
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "VC Boom: ",
+      "total_score": 20,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 3,
+        "D4": 3,
+        "D5": 3,
+        "D6": 3
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Chronicle",
+      "total_score": 20,
+      "scores": {
+        "D1": 5,
+        "D2": 1,
+        "D3": 3,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Time to Ground",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Time",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "GUI",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Human",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Efficiency",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Time to",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "to Ground",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -6309,33 +6476,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Video Diffusion Distillation",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Diffusion Distillation",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Diffusion Distillation with",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -6517,72 +6658,7 @@
       "status": "继续观察"
     },
     {
-      "term": "USDCraft v2 Self-Improving",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "v2 Self-Improving",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "v2 Self-Improving Physics-Typed",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Self-Improving Physics-Typed",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Self-Improving Physics-Typed Programmatic",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Physics-Typed Programmatic",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -7037,59 +7113,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Agents via Evidence-Grounded",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "via Evidence-Grounded",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "via Evidence-Grounded Agentic",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Evidence-Grounded Agentic",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Evidence-Grounded Agentic Post-Training",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -7168,19 +7192,6 @@
     },
     {
       "term": "Signals, Not Verdicts",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Stateful Runtime Protection for Tool-Using Agents",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -7336,33 +7347,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Verdicts Stateful Runtime",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Stateful Runtime",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Stateful Runtime Protection",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -7402,19 +7387,6 @@
     },
     {
       "term": "Protection for",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Protection for Tool-Using",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -7467,19 +7439,6 @@
     },
     {
       "term": "Divide and Accelerate",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Target Asymmetry for Efficient Video Editing",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -7662,19 +7621,6 @@
     },
     {
       "term": "Source-Target Asymmetry",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Source-Target Asymmetry for",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -8324,19 +8270,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Can Coding Agents Fold Proteins on Their Own?",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Dream",
       "total_score": 19,
       "scores": {
@@ -8636,19 +8569,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Reliable Physical Intelligence via Scaling",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "ABot",
       "total_score": 19,
       "scores": {
@@ -8767,19 +8687,6 @@
     },
     {
       "term": "SpecWAM",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Time World Action Models in One GPU",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -9104,46 +9011,7 @@
       "status": "继续观察"
     },
     {
-      "term": "GPU-Hour with Draft-and-Correct",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "with Draft-and-Correct",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "with Draft-and-Correct Decoding",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Draft-and-Correct Decoding",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -9300,19 +9168,6 @@
     },
     {
       "term": "TTT-Drive",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Time Scene Memory for Feed",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -9482,19 +9337,6 @@
     },
     {
       "term": "TTT-Drive Test-Time",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "TTT-Drive Test-Time Scene",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -10326,59 +10168,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Generation through Forward-Inverse",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "through Forward-Inverse",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "through Forward-Inverse Agreement",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Forward-Inverse Agreement",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Probabilistic Transformers for Generative Models",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -10495,32 +10285,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Language Models Are Fast Self",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Checking Pointing Decision Models",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Vision-Language",
       "total_score": 19,
       "scores": {
@@ -10586,33 +10350,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Small Vision-Language Models",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Vision-Language Models",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Vision-Language Models Are",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -10742,19 +10480,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Programmatic Multimodal Memory",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Read",
       "total_score": 19,
       "scores": {
@@ -10782,19 +10507,6 @@
     },
     {
       "term": "Multimodal Memory",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Multimodal Memory Learning",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -11016,19 +10728,6 @@
     },
     {
       "term": "LiteCa Memory-Efficient",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "LiteCa Memory-Efficient Feature",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -11483,33 +11182,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Efficiently Post-Training",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Post-Training Terminal",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Post-Training Terminal Agents",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -11796,19 +11469,6 @@
     },
     {
       "term": "Variable-size Discovery",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Variable-size Discovery and",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -12471,19 +12131,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Side-Decoupled Language-Image Pre-Training",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Decoupled Language",
       "total_score": 19,
       "scores": {
@@ -12666,71 +12313,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Where Side-Decoupled Language-Image",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Side-Decoupled Language-Image",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Language-Image Pre-Training",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Diffusion-Based View Synthesis Revisited",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Based View Synthesis Revisited",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Diffusion-Based",
       "total_score": 19,
       "scores": {
@@ -12797,19 +12379,6 @@
     },
     {
       "term": "Diffusion-Based View",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Diffusion-Based View Synthesis",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -13005,19 +12574,6 @@
     },
     {
       "term": "Environment for",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Environment for Long-Horizon",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -13525,19 +13081,6 @@
     },
     {
       "term": "SageVLA-A2 Zero-Shot",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "SageVLA-A2 Zero-Shot Instruction",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -14486,19 +14029,6 @@
       "status": "继续观察"
     },
     {
-      "term": "for Completing Full-Length",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Completing Full-Length",
       "total_score": 19,
       "scores": {
@@ -14551,19 +14081,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Reinforcing Creativity in Diffusion Generative Models",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Self-Reinforcing",
       "total_score": 19,
       "scores": {
@@ -14591,32 +14108,6 @@
     },
     {
       "term": "Creativity",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Self-Reinforcing Creativity",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Self-Reinforcing Creativity in",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -14669,19 +14160,6 @@
     },
     {
       "term": "Diffusion Generative",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Diffusion Generative Models",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -14941,32 +14419,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Product-Level World Models for Coding Agents",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Level World Models for Coding Agents",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Product-Level",
       "total_score": 19,
       "scores": {
@@ -15136,46 +14588,7 @@
       "status": "继续观察"
     },
     {
-      "term": "the Observation Product-Level",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Observation Product-Level",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Product-Level World",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Product-Level World Models",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -15539,19 +14952,6 @@
       "status": "继续观察"
     },
     {
-      "term": "KnowinAgent-for-RoboDojo Technical",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Technical Report",
       "total_score": 19,
       "scores": {
@@ -15696,19 +15096,6 @@
     },
     {
       "term": "Lost on Campus",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Language Models in the Wild",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -15891,32 +15278,6 @@
     },
     {
       "term": "Reasoning of",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Reasoning of Vision-Language",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Vision-Language Models in",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -16176,19 +15537,6 @@
       "status": "继续观察"
     },
     {
-      "term": "for Test-Time Reinforcement",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Test-Time Reinforcement",
       "total_score": 19,
       "scores": {
@@ -16372,19 +15720,6 @@
     },
     {
       "term": "Discrete Diffusion",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Discrete Diffusion Models",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -16658,19 +15993,6 @@
     },
     {
       "term": "Heterogeneous Embodied",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Heterogeneous Embodied Models",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -17216,32 +16538,6 @@
       "status": "继续观察"
     },
     {
-      "term": "DStreamer Acceptance-Aligned",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Acceptance-Aligned Diffusion",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Diffusion Streaming",
       "total_score": 19,
       "scores": {
@@ -17281,19 +16577,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Streaming for High-Throughput",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "for High-Throughput",
       "total_score": 19,
       "scores": {
@@ -17307,33 +16590,7 @@
       "status": "继续观察"
     },
     {
-      "term": "for High-Throughput Serving",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "High-Throughput Serving",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "High-Throughput Serving and",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -17814,58 +17071,6 @@
       "status": "继续观察"
     },
     {
-      "term": "A Rule-Grounded Vision-Language",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Rule-Grounded Vision-Language",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Rule-Grounded Vision-Language Model",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Vision-Language Model for",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Model for",
       "total_score": 19,
       "scores": {
@@ -18023,19 +17228,6 @@
     },
     {
       "term": "VGGT",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Correspondence Cross-View",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -18971,19 +18163,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Pretraining for Text-to-Speech",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "for Text-to-Speech",
       "total_score": 19,
       "scores": {
@@ -19257,19 +18436,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Benchmarking Multimodal Agents",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Multimodal Agents",
       "total_score": 19,
       "scores": {
@@ -19375,19 +18541,6 @@
     },
     {
       "term": "SkillVec",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Extracting Composable Skills via Weight-Space Editing",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -20570,58 +19723,6 @@
       "status": "继续观察"
     },
     {
-      "term": "PhysGenHOI Physics-Conditioned",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "PhysGenHOI Physics-Conditioned Hand-Object",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Physics-Conditioned Hand-Object",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Physics-Conditioned Hand-Object Interaction",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Hand-Object Interaction",
       "total_score": 19,
       "scores": {
@@ -21155,45 +20256,6 @@
       "status": "继续观察"
     },
     {
-      "term": "2RO Local-Global Dual-Relation",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Local-Global Dual-Relation",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Local-Global Dual-Relation Reading",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Dual-Relation Reading",
       "total_score": 19,
       "scores": {
@@ -21493,19 +20555,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Evidence-Centric Audiovisual",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Audiovisual Question",
       "total_score": 19,
       "scores": {
@@ -21610,19 +20659,6 @@
       "status": "继续观察"
     },
     {
-      "term": "A transductive framework for boosting zero",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "A transductive",
       "total_score": 19,
       "scores": {
@@ -21649,7 +20685,7 @@
       "status": "继续观察"
     },
     {
-      "term": "AWS Activate Credits",
+      "term": "Gamma:",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -21662,7 +20698,7 @@
       "status": "继续观察"
     },
     {
-      "term": "AWS",
+      "term": "Gamma: ",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -21675,7 +20711,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Activate",
+      "term": "Alloy:",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -21688,163 +20724,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Credits",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "AWS Activate",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Activate Credits",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Supademo",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Inrō AI:",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Inr",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Inr AI",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Inrō AI: ",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Boom",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "VC",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Me.bot",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Me.bot for",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "for iOS",
+      "term": "Alloy: ",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -21883,7 +20763,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Reach from SalesStream.ai:",
+      "term": "Pitch:",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -21896,7 +20776,72 @@
       "status": "继续观察"
     },
     {
-      "term": "Reach from SalesStream.ai",
+      "term": "Pitch: ",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Cello:",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Cello: ",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "ContentRadar:",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "ContentRadar: ",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Reach from SalesStream.ai:",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -21935,33 +20880,7 @@
       "status": "继续观察"
     },
     {
-      "term": "SalesStream",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Reach from",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "from SalesStream.ai",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -21987,111 +20906,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Decktopus",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Public",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Commenting",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Commented",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Public Commenting",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Public Commenting by",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Commenting by",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Commenting by Commented",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "by Commented",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -22130,20 +20945,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Lero - Email Validator:",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Lero",
+      "term": "Email Validator:",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -22169,19 +20971,6 @@
       "status": "继续观察"
     },
     {
-      "term": "Validator",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
       "term": "Lero Email",
       "total_score": 19,
       "scores": {
@@ -22195,7 +20984,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Lero Email Validator",
+      "term": "DeckLinks:",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -22208,72 +20997,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Lero - Email Validator: ",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Presenter",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "TurboAnimator",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Google",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "Slides",
-      "total_score": 19,
-      "scores": {
-        "D1": 5,
-        "D2": 3,
-        "D3": 0,
-        "D4": 3,
-        "D5": 3,
-        "D6": 5
-      },
-      "status": "继续观察"
-    },
-    {
-      "term": "TurboAnimator for",
+      "term": "DeckLinks: ",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -22338,7 +21062,59 @@
       "status": "继续观察"
     },
     {
+      "term": "TurboAnimator for Google Slides: ",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Beautiful.ai:",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Beautiful.ai",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Beautiful",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Beautiful.ai: ",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -22403,6 +21179,32 @@
       "status": "继续观察"
     },
     {
+      "term": "Sendsteps.ai:",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
+      "term": "Sendsteps.ai",
+      "total_score": 19,
+      "scores": {
+        "D1": 5,
+        "D2": 3,
+        "D3": 0,
+        "D4": 3,
+        "D5": 3,
+        "D6": 5
+      },
+      "status": "继续观察"
+    },
+    {
       "term": "Sendsteps",
       "total_score": 19,
       "scores": {
@@ -22416,7 +21218,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Boom video:",
+      "term": "Sendsteps.ai: ",
       "total_score": 19,
       "scores": {
         "D1": 5,
@@ -22429,7 +21231,7 @@
       "status": "继续观察"
     },
     {
-      "term": "Boom video: ",
+      "term": "Boom video",
       "total_score": 19,
       "scores": {
         "D1": 5,
