@@ -97517,70 +97517,97 @@
     {
       "term": "Arcjet: One set of rules for every AI agent your company runs",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "缺少关键功能或支持"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "需要更多导出格式"
+      ]
     },
     {
       "term": "Brandy",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "用户用 Excel/表格手动处理",
+        "批量下载后拖拽迁移部署"
+      ],
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "Brandy: See what ChatGPT, Gemini and Perplexity say about you",
       "top_complaints": [
         "定价过高，流量上来后成本飙升"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
+      "desired_features": [
+        "期望官方支持更多功能"
+      ]
     },
     {
       "term": "CodeRabbit v2 Review Harness",
       "top_complaints": [
         "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持"
+        "难以控制输出，依赖精细 prompt",
+        "生成代码存在安全漏洞"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "导出再导入的复制粘贴流程",
+        "用临时 hack 绕过限制",
+        "转向自托管或其他部署平台"
+      ],
       "desired_features": []
     },
     {
       "term": "CodeRabbit v2 Review Harness: Pay",
       "top_complaints": [
         "频繁出 bug，功能不稳定",
+        "难以控制输出，依赖精细 prompt",
         "定价过高，流量上来后成本飙升"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "用临时 hack 绕过限制",
+        "导出再导入的复制粘贴流程"
+      ],
       "desired_features": []
     },
     {
       "term": "CodeRabbit v2 Review Harness: Pay-per-review AI code checks with deeper codebase tracing",
       "top_complaints": [
         "频繁出 bug，功能不稳定",
+        "难以控制输出，依赖精细 prompt",
         "定价过高，流量上来后成本飙升"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "导出再导入的复制粘贴流程",
+        "用临时 hack 绕过限制"
+      ],
       "desired_features": []
     },
     {
       "term": "DFIRST",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "DFIRST: One shared Claude Code agent for marketing teams",
       "top_complaints": [
-        "定价过高，流量上来后成本飙升"
+        "缺少关键功能或支持",
+        "难以控制输出，依赖精细 prompt",
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [
-        "批量下载后拖拽迁移部署",
-        "手动逐步处理"
+        "批量下载后拖拽迁移部署"
       ],
       "desired_features": []
     },
@@ -97589,7 +97616,7 @@
       "top_complaints": [
         "频繁出 bug，功能不稳定",
         "使用体验差，令人沮丧",
-        "难以控制输出，依赖精细 prompt"
+        "平台锁定，迁移困难"
       ],
       "workarounds": [],
       "desired_features": []
@@ -97597,7 +97624,8 @@
     {
       "term": "Filament: The free group chat for friends and their agents",
       "top_complaints": [
-        "难以维护，技术债快速累积"
+        "难以维护，技术债快速累积",
+        "缺少关键功能或支持"
       ],
       "workarounds": [],
       "desired_features": []
@@ -97606,18 +97634,21 @@
       "term": "Framer AI workflows",
       "top_complaints": [
         "定价过高，流量上来后成本飙升",
-        "扩展性差，大规模部署受限",
-        "使用体验差，令人沮丧"
+        "使用体验差，令人沮丧",
+        "扩展性差，大规模部署受限"
       ],
       "workarounds": [
         "用户用 Excel/表格手动处理"
       ],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "Framer AI workflows: Put Framer's Agent to work on your site",
       "top_complaints": [
         "缺少关键功能或支持",
+        "定价过高，流量上来后成本飙升",
         "频繁出 bug，功能不稳定"
       ],
       "workarounds": [],
@@ -97626,9 +97657,7 @@
     {
       "term": "Free Social API",
       "top_complaints": [
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持",
-        "平台锁定，迁移困难"
+        "缺少关键功能或支持"
       ],
       "workarounds": [
         "转向自托管或其他部署平台"
@@ -97638,7 +97667,7 @@
     {
       "term": "Free Social API: Scrape TikTok, YouTube, Reddit for free.",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "难以维护，技术债快速累积"
       ],
       "workarounds": [],
       "desired_features": []
@@ -97656,9 +97685,9 @@
     {
       "term": "Google Antigravity v2.39.0: Fork conversations and bring your own Gemini API key",
       "top_complaints": [
-        "难以控制输出，依赖精细 prompt",
         "先说结论：Google Antigravity 在 v2.39.0（2026 年 12 月 8 日发布、12 月...",
-        "同一版本中的一项相关修复改变了错误处理方式：当 Gemini API..."
+        "同一版本中的一项相关修复改变了错误处理方式：当 Gemini API...",
+        "难以控制输出，依赖精细 prompt"
       ],
       "workarounds": [],
       "desired_features": []
@@ -97666,17 +97695,22 @@
     {
       "term": "Instinct app",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "用户主动寻找替代方案",
+        "定价过高，流量上来后成本飙升"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "转向自托管或其他部署平台"
+      ],
       "desired_features": []
     },
     {
       "term": "Instinct app: Message",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "缺少关键功能或支持"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "转向自托管或其他部署平台"
+      ],
       "desired_features": []
     },
     {
@@ -97691,17 +97725,15 @@
     {
       "term": "Jason AI GTM Harness",
       "top_complaints": [
-        "定价过高，流量上来后成本飙升"
+        "搜索结果中未发现明确用户痛点"
       ],
-      "workarounds": [
-        "转向自托管或其他部署平台"
-      ],
+      "workarounds": [],
       "desired_features": []
     },
     {
       "term": "Jason AI GTM Harness: A GTM team of nine specialists inside your AI agent",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "搜索结果中未发现明确用户痛点"
       ],
       "workarounds": [
         "转向自托管或其他部署平台"
@@ -97714,15 +97746,15 @@
         "使用体验差，令人沮丧"
       ],
       "workarounds": [
-        "用临时 hack 绕过限制",
-        "转向自托管或其他部署平台"
+        "转向自托管或其他部署平台",
+        "用临时 hack 绕过限制"
       ],
       "desired_features": []
     },
     {
       "term": "JetBrains Air in IDEs: Already paying for an agent? Use it in Air.",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [],
       "desired_features": []
@@ -97730,7 +97762,7 @@
     {
       "term": "Lumier",
       "top_complaints": [
-        "使用体验差，令人沮丧"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [
         "用户用 Excel/表格手动处理"
@@ -97756,8 +97788,8 @@
     {
       "term": "Monid",
       "top_complaints": [
-        "定价过高，流量上来后成本飙升",
         "频繁出 bug，功能不稳定",
+        "定价过高，流量上来后成本飙升",
         "缺少关键功能或支持"
       ],
       "workarounds": [
@@ -97771,12 +97803,14 @@
         "缺少关键功能或支持"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "需要批量处理或 API 接入"
+      ]
     },
     {
       "term": "Monid: Free Social API: Scrape TikTok, YouTube, Reddit for free.",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "缺少关键功能或支持"
       ],
       "workarounds": [],
       "desired_features": []
@@ -97784,9 +97818,11 @@
     {
       "term": "Mudbase Studio",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "搜索结果中未发现明确用户痛点"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "批量下载后拖拽迁移部署"
+      ],
       "desired_features": []
     },
     {
@@ -97800,25 +97836,28 @@
     {
       "term": "PixVerse V7",
       "top_complaints": [
-        "使用体验差，令人沮丧"
+        "用户主动寻找替代方案"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
       "desired_features": []
     },
     {
       "term": "PixVerse V7: A flagship AI video model for fast, precise production",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "使用体验差，令人沮丧"
+        "使用体验差，令人沮丧",
+        "频繁出 bug，功能不稳定"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "用户用 Excel/表格手动处理"
+      ],
       "desired_features": []
     },
     {
       "term": "Sunzu",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持"
+        "搜索结果中未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -97842,11 +97881,12 @@
     {
       "term": "Voyager",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "学习曲线陡峭，上手困难",
-        "使用体验差，令人沮丧"
+        "用户主动寻找替代方案"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "转向自托管或其他部署平台",
+        "用户用 Excel/表格手动处理"
+      ],
       "desired_features": []
     },
     {
@@ -97860,8 +97900,7 @@
     {
       "term": "Website Conversion Audit",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "用户主动寻找替代方案"
+        "搜索结果中未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -97870,7 +97909,7 @@
       "term": "Website Conversion Audit: Find where your site loses conversions (5 minutes AI audit).",
       "top_complaints": [
         "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持",
+        "学习曲线陡峭，上手困难",
         "使用体验差，令人沮丧"
       ],
       "workarounds": [],
@@ -97879,7 +97918,7 @@
     {
       "term": "own.page 2.0",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "缺少关键功能或支持"
       ],
       "workarounds": [],
       "desired_features": []
@@ -97887,11 +97926,10 @@
     {
       "term": "own.page 2.0: Paste one link. AI builds your bento link in bio",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
       "workarounds": [
-        "批量下载后拖拽迁移部署",
-        "用临时 hack 绕过限制"
+        "批量下载后拖拽迁移部署"
       ],
       "desired_features": []
     }
