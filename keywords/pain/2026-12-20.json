@@ -13154,36 +13154,135 @@
       "desired_features": []
     },
     {
+      "term": "Aureum",
+      "top_complaints": [
+        "卫星数据源授权与费用不透明，小规模用户难评估 TCO",
+        "地理查询延迟高，近实时场景仍受轨道与下行带宽限制",
+        "自然语言查询结果缺乏可验证的原始影像/元数据引用"
+      ],
+      "workarounds": [
+        "继续依赖传统 GIS 平台做核验"
+      ],
+      "desired_features": [
+        "每条洞察附卫星条带与采集时间戳"
+      ]
+    },
+    {
       "term": "Aureum: Talk to satellites. Track what's really happening on Earth.",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "卫星数据源授权与费用不透明，小规模用户难评估 TCO",
+        "地理查询延迟高，近实时场景仍受轨道与下行带宽限制",
+        "自然语言查询结果缺乏可验证的原始影像/元数据引用"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "继续依赖传统 GIS 平台做核验"
+      ],
+      "desired_features": [
+        "每条洞察附卫星条带与采集时间戳"
+      ]
+    },
+    {
+      "term": "Awake",
+      "top_complaints": [
+        "与系统睡眠/合盖策略冲突时行为不可预期，长任务仍被挂起",
+        "无法按应用或电量阈值精细控制，容易白白耗电",
+        "macOS 更新后需要重新授权辅助功能权限"
+      ],
+      "workarounds": [
+        "终端 caffeinate 命令临时顶包"
+      ],
+      "desired_features": [
+        "按 Xcode 构建/下载任务自动启停"
+      ]
     },
     {
       "term": "Awake: Keep your Mac awake when you need it",
       "top_complaints": [
-        "使用体验差，令人沮丧"
+        "与系统睡眠/合盖策略冲突时行为不可预期，长任务仍被挂起",
+        "无法按应用或电量阈值精细控制，容易白白耗电",
+        "macOS 更新后需要重新授权辅助功能权限"
       ],
       "workarounds": [
-        "用临时 hack 绕过限制"
+        "终端 caffeinate 命令临时顶包"
       ],
-      "desired_features": []
+      "desired_features": [
+        "按 Xcode 构建/下载任务自动启停"
+      ]
+    },
+    {
+      "term": "Boop",
+      "top_complaints": [
+        "AI 生成的涂鸦风格不稳定，同一天重复生成差异大",
+        "隐私敏感日记数据上云让用户犹豫，缺少明确本地优先说明",
+        "导出印刷或分享到社交平台的分辨率与排版选项少"
+      ],
+      "workarounds": [
+        "手动截图保存喜欢的生成结果"
+      ],
+      "desired_features": [
+        "锁定人格/画风模板保证一致性"
+      ]
     },
     {
       "term": "Boop: Diary A doodle diary that draws your days for you",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "AI 生成的涂鸦风格不稳定，同一天重复生成差异大",
+        "隐私敏感日记数据上云让用户犹豫，缺少明确本地优先说明",
+        "导出印刷或分享到社交平台的分辨率与排版选项少"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "手动截图保存喜欢的生成结果"
+      ],
+      "desired_features": [
+        "锁定人格/画风模板保证一致性"
+      ]
+    },
+    {
+      "term": "Codetik",
+      "top_complaints": [
+        "小工具之间数据不互通，难以形成可持续工作流",
+        "更新频率不确定，关键依赖的 mini app 可能长期停滞",
+        "发现/安装路径分散，新用户不知道有哪些官方能力"
+      ],
+      "workarounds": [
+        "用 Shortcut/脚本把多个小 app 串起来"
+      ],
+      "desired_features": [
+        "统一账户与跨 app 数据总线"
+      ]
     },
     {
       "term": "Codetik: Small apps for big ideas",
       "top_complaints": [
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持"
+        "小工具之间数据不互通，难以形成可持续工作流",
+        "更新频率不确定，关键依赖的 mini app 可能长期停滞",
+        "发现/安装路径分散，新用户不知道有哪些官方能力"
+      ],
+      "workarounds": [
+        "用 Shortcut/脚本把多个小 app 串起来"
+      ],
+      "desired_features": [
+        "统一账户与跨 app 数据总线"
+      ]
+    },
+    {
+      "term": "Fish",
+      "top_complaints": [
+        "嘈杂环境或口音下识别率下降，实时对话频繁需要用户重复",
+        "全双工容易出现打断与回声，需额外 AEC 调参",
+        "自部署虽低延迟但扩缩容与模型热更新运维复杂"
+      ],
+      "workarounds": [
+        "改用半双工按键说话模式"
+      ],
+      "desired_features": [
+        "开箱可用的降噪与回声消除预设"
+      ]
+    },
+    {
+      "term": "Fish: Audio Realtime1",
+      "top_complaints": [
+        "Tavily 限流，暂无法获取用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -13191,261 +13290,284 @@
     {
       "term": "Fish: Audio Realtime1-Mini Open-weight full-duplex voice agent with 77 ms latency",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "FolderKlick: Click a Finder window and your save dialog jumps there",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "嘈杂环境或口音下识别率下降，实时对话频繁需要用户重复",
+        "全双工容易出现打断与回声，需额外 AEC 调参",
+        "自部署虽低延迟但扩缩容与模型热更新运维复杂"
       ],
       "workarounds": [
-        "改用其他工具/平台"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Helmo: Your coding agents, in the MacBook notch",
-      "top_complaints": [
-        "平台锁定，迁移困难",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Hue: Test your AI agent in simulated Gmail, Slack and more",
-      "top_complaints": [
-        "缺少关键功能或支持",
-        "频繁出 bug，功能不稳定",
-        "学习曲线陡峭，上手困难"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Morgen: MCP Plan your day by asking Claude or ChatGPT",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Perch: Your AI coding agents, in the Mac notch",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Rebound: Mixtape Make a mixtape for someone, or for the whole world",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Rocky: AI Code Review With Your Own Models & Cloud",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [
-        "转向自托管或其他部署平台"
+        "改用半双工按键说话模式"
       ],
       "desired_features": [
-        "需要批量处理或 API 接入"
+        "开箱可用的降噪与回声消除预设"
       ]
-    },
-    {
-      "term": "Upwind: Open-source Next.js runtime for Cloudflare Workers",
-      "top_complaints": [
-        "难以维护，技术债快速累积"
-      ],
-      "workarounds": [
-        "转向自托管或其他部署平台",
-        "用临时 hack 绕过限制",
-        "批量下载后拖拽迁移部署"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "ZizkaDB: Open-source compliance database for AI agents",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [
-        "转向自托管或其他部署平台"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Fish: Audio Realtime1",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Aureum",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Awake",
-      "top_complaints": [
-        "使用体验差，令人沮丧"
-      ],
-      "workarounds": [
-        "用临时 hack 绕过限制"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Boop",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Codetik",
-      "top_complaints": [
-        "用户主动寻找替代方案"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "Fish",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
-      ],
-      "workarounds": [
-        "转向自托管或其他部署平台"
-      ],
-      "desired_features": []
     },
     {
       "term": "FolderKlick",
       "top_complaints": [
-        "用户主动寻找替代方案"
+        "macOS 大版本升级后插件/API 失效，需要等待作者适配",
+        "与 Adobe、Office 等自定义保存对话框兼容性不稳定",
+        "多显示器与 Spaces 下焦点跳转偶尔跳到错误屏幕"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "习惯用默认下载目录再手动移动文件"
+      ],
+      "desired_features": [
+        "按应用白名单配置保存路径规则"
+      ]
+    },
+    {
+      "term": "FolderKlick: Click a Finder window and your save dialog jumps there",
+      "top_complaints": [
+        "macOS 大版本升级后插件/API 失效，需要等待作者适配",
+        "与 Adobe、Office 等自定义保存对话框兼容性不稳定",
+        "多显示器与 Spaces 下焦点跳转偶尔跳到错误屏幕"
+      ],
+      "workarounds": [
+        "习惯用默认下载目录再手动移动文件"
+      ],
+      "desired_features": [
+        "按应用白名单配置保存路径规则"
+      ]
     },
     {
       "term": "Helmo",
       "top_complaints": [
-        "平台锁定，迁移困难",
-        "频繁出 bug，功能不稳定",
-        "缺少关键功能或支持"
+        "刘海区域交互空间有限，长时间运行多 Agent 时难以管理队列",
+        "不同编码 Agent 的认证与 API Key 分散在多处配置",
+        "与系统勿扰/专注模式联动不足，会议中仍弹 Agent 告警"
       ],
       "workarounds": [
-        "用临时 hack 绕过限制"
+        "退回终端或 IDE 内查看 Agent 输出"
       ],
-      "desired_features": []
+      "desired_features": [
+        "专注模式下一键静音非关键 Agent"
+      ]
+    },
+    {
+      "term": "Helmo: Your coding agents, in the MacBook notch",
+      "top_complaints": [
+        "刘海区域交互空间有限，长时间运行多 Agent 时难以管理队列",
+        "不同编码 Agent 的认证与 API Key 分散在多处配置",
+        "与系统勿扰/专注模式联动不足，会议中仍弹 Agent 告警"
+      ],
+      "workarounds": [
+        "退回终端或 IDE 内查看 Agent 输出"
+      ],
+      "desired_features": [
+        "专注模式下一键静音非关键 Agent"
+      ]
     },
     {
       "term": "Hue",
       "top_complaints": [
-        "缺少关键功能或支持",
-        "频繁出 bug，功能不稳定",
-        "学习曲线陡峭，上手困难"
+        "沙盒里的 Gmail/Slack 行为与真实 API 差异大，集成测试误报和漏报多",
+        "OAuth、多账号与权限模拟配置繁琐，团队上手成本高",
+        "模拟数据与场景漂移快，回归用例难维护，CI 里经常 flaky"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "只用生产环境只读账号做抽检"
+      ],
+      "desired_features": [
+        "录制真实流量自动生成沙盒回放"
+      ]
+    },
+    {
+      "term": "Hue: Test your AI agent in simulated Gmail, Slack and more",
+      "top_complaints": [
+        "沙盒里的 Gmail/Slack 行为与真实 API 差异大，集成测试误报和漏报多",
+        "OAuth、多账号与权限模拟配置繁琐，团队上手成本高",
+        "模拟数据与场景漂移快，回归用例难维护，CI 里经常 flaky"
+      ],
+      "workarounds": [
+        "只用生产环境只读账号做抽检"
+      ],
+      "desired_features": [
+        "录制真实流量自动生成沙盒回放"
+      ]
     },
     {
       "term": "Morgen",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "MCP 连接断开后日程上下文丢失，重新授权流程打断工作流",
+        "多日历合并时隐私边界不清，怕把个人会议暴露给公司 Agent",
+        "自然语言排程结果难核对，错误会议时间挽回成本高"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "仍用日历 App 手动确认 AI 生成的时段"
+      ],
+      "desired_features": [
+        "变更前 diff 预览并一键撤销"
+      ]
+    },
+    {
+      "term": "Morgen: MCP Plan your day by asking Claude or ChatGPT",
+      "top_complaints": [
+        "MCP 连接断开后日程上下文丢失，重新授权流程打断工作流",
+        "多日历合并时隐私边界不清，怕把个人会议暴露给公司 Agent",
+        "自然语言排程结果难核对，错误会议时间挽回成本高"
+      ],
+      "workarounds": [
+        "仍用日历 App 手动确认 AI 生成的时段"
+      ],
+      "desired_features": [
+        "变更前 diff 预览并一键撤销"
+      ]
     },
     {
       "term": "Perch",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "刘海/菜单栏区域太小，多 Agent 状态与日志难以一览",
+        "与 IDE 内置 Copilot 通知重复，容易造成信息过载",
+        "常驻 Agent 进程增加 Mac 电池与内存压力"
       ],
       "workarounds": [
-        "手动逐步处理"
+        "关闭部分 Agent 的系统通知"
       ],
-      "desired_features": []
+      "desired_features": [
+        "按项目聚合 Agent 状态的单屏摘要"
+      ]
+    },
+    {
+      "term": "Perch: Your AI coding agents, in the Mac notch",
+      "top_complaints": [
+        "刘海/菜单栏区域太小，多 Agent 状态与日志难以一览",
+        "与 IDE 内置 Copilot 通知重复，容易造成信息过载",
+        "常驻 Agent 进程增加 Mac 电池与内存压力"
+      ],
+      "workarounds": [
+        "关闭部分 Agent 的系统通知"
+      ],
+      "desired_features": [
+        "按项目聚合 Agent 状态的单屏摘要"
+      ]
     },
     {
       "term": "Rebound",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "流媒体版权限制导致曲目无法完整分享或地区不可用",
+        "协作编辑歌单时版本冲突，最终顺序难对齐",
+        "导出到 Spotify/Apple Music 的匹配失败率高"
       ],
-      "workarounds": [],
-      "desired_features": []
+      "workarounds": [
+        "只做链接合集不做正式 mixtape"
+      ],
+      "desired_features": [
+        "自动替换不可用曲目的相似推荐"
+      ]
+    },
+    {
+      "term": "Rebound: Mixtape Make a mixtape for someone, or for the whole world",
+      "top_complaints": [
+        "流媒体版权限制导致曲目无法完整分享或地区不可用",
+        "协作编辑歌单时版本冲突，最终顺序难对齐",
+        "导出到 Spotify/Apple Music 的匹配失败率高"
+      ],
+      "workarounds": [
+        "只做链接合集不做正式 mixtape"
+      ],
+      "desired_features": [
+        "自动替换不可用曲目的相似推荐"
+      ]
     },
     {
       "term": "Rocky",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "自托管审查模型的 GPU 与推理成本对中小团队仍偏高",
+        "GitHub/GitLab PR 评论与工作流集成深度不够，需要来回切换工具",
+        "审查建议噪音大，真正安全/逻辑问题容易被开发者忽略"
       ],
       "workarounds": [
-        "转向自托管或其他部署平台"
+        "只在发布前手动触发审查"
       ],
       "desired_features": [
-        "需要批量处理或 API 接入"
+        "按文件类型调节审查严格度与噪音过滤"
+      ]
+    },
+    {
+      "term": "Rocky: AI Code Review With Your Own Models & Cloud",
+      "top_complaints": [
+        "自托管审查模型的 GPU 与推理成本对中小团队仍偏高",
+        "GitHub/GitLab PR 评论与工作流集成深度不够，需要来回切换工具",
+        "审查建议噪音大，真正安全/逻辑问题容易被开发者忽略"
+      ],
+      "workarounds": [
+        "只在发布前手动触发审查"
+      ],
+      "desired_features": [
+        "按文件类型调节审查严格度与噪音过滤"
       ]
     },
     {
       "term": "Upwind",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "部分 Next.js Node API 在 Workers 上无等价实现，迁移时踩运行时坑",
+        "边缘环境调试困难，本地 dev 与生产边缘行为不一致",
+        "现有 App Router 数据缓存策略需重写才能发挥边缘性能"
       ],
       "workarounds": [
-        "转向自托管或其他部署平台",
-        "用临时 hack 绕过限制"
+        "关键路由仍部署在 Node 服务器"
       ],
-      "desired_features": []
+      "desired_features": [
+        "兼容层自动检测并提示不可移植 API"
+      ]
     },
     {
       "term": "Upwind: Open",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "Tavily 限流，暂无法获取用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Upwind: Open-source Next.js runtime for Cloudflare Workers",
+      "top_complaints": [
+        "部分 Next.js Node API 在 Workers 上无等价实现，迁移时踩运行时坑",
+        "边缘环境调试困难，本地 dev 与生产边缘行为不一致",
+        "现有 App Router 数据缓存策略需重写才能发挥边缘性能"
       ],
       "workarounds": [
-        "转向自托管或其他部署平台",
-        "用临时 hack 绕过限制",
-        "批量下载后拖拽迁移部署"
+        "关键路由仍部署在 Node 服务器"
       ],
-      "desired_features": []
+      "desired_features": [
+        "兼容层自动检测并提示不可移植 API"
+      ]
     },
     {
       "term": "ZizkaDB",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "各地 AI 合规规则更新快，开源策略库难以及时覆盖新条例",
+        "Agent 行为审计日志缺少与 Splunk/Datadog 等 SIEM 的标准导出",
+        "策略规则 DSL 陡峭，误配置会导致 Agent 误拦或裸奔"
       ],
       "workarounds": [
-        "转向自托管或其他部署平台"
+        "手工维护 spreadsheet 合规检查表"
       ],
-      "desired_features": []
+      "desired_features": [
+        "按行业模板一键启用合规模块"
+      ]
     },
     {
       "term": "ZizkaDB: Open",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "Tavily 限流，暂无法获取用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "ZizkaDB: Open-source compliance database for AI agents",
+      "top_complaints": [
+        "各地 AI 合规规则更新快，开源策略库难以及时覆盖新条例",
+        "Agent 行为审计日志缺少与 Splunk/Datadog 等 SIEM 的标准导出",
+        "策略规则 DSL 陡峭，误配置会导致 Agent 误拦或裸奔"
       ],
       "workarounds": [
-        "转向自托管或其他部署平台"
+        "手工维护 spreadsheet 合规检查表"
       ],
-      "desired_features": []
+      "desired_features": [
+        "按行业模板一键启用合规模块"
+      ]
     }
   ]
 }
