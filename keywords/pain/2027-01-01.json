@@ -69964,8 +69964,7 @@
     {
       "term": "0security: Open",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "平台锁定，迁移困难"
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [],
       "desired_features": []
@@ -69973,19 +69972,24 @@
     {
       "term": "0security: Open-source AI agents scan code for security flaws",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "频繁出 bug，功能不稳定",
+        "缺少关键功能或支持",
+        "难以控制输出，依赖精细 prompt"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "2: One AI model for 200+ real",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "用户主动寻找替代方案"
+        "定价过高，流量上来后成本飙升",
+        "使用体验差，令人沮丧",
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [
-        "转向自托管或其他部署平台"
+        "用户用 Excel/表格手动处理"
       ],
       "desired_features": [
         "需要批量处理或 API 接入"
@@ -69994,7 +69998,7 @@
     {
       "term": "BillWarden",
       "top_complaints": [
-        "用户主动寻找替代方案"
+        "搜索结果中未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -70003,18 +70007,15 @@
       "term": "BillWarden: Tracks hourly usage alerting when cloud AI costs spike",
       "top_complaints": [
         "频繁出 bug，功能不稳定",
-        "定价过高，流量上来后成本飙升",
-        "缺少关键功能或支持"
+        "定价过高，流量上来后成本飙升"
       ],
       "workarounds": [],
-      "desired_features": [
-        "期望官方支持更多功能"
-      ]
+      "desired_features": []
     },
     {
       "term": "Blober.io",
       "top_complaints": [
-        "用户主动寻找替代方案"
+        "搜索结果中未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -70022,10 +70023,12 @@
     {
       "term": "Blober.io: Move files between 25+ clouds",
       "top_complaints": [
-        "平台锁定，迁移困难"
+        "频繁出 bug，功能不稳定",
+        "缺少关键功能或支持"
       ],
       "workarounds": [
         "批量下载后拖拽迁移部署",
+        "用户用 Excel/表格手动处理",
         "改用其他工具/平台"
       ],
       "desired_features": []
@@ -70037,8 +70040,7 @@
         "缺少关键功能或支持"
       ],
       "workarounds": [
-        "用户用 Excel/表格手动处理",
-        "批量下载后拖拽迁移部署"
+        "用临时 hack 绕过限制"
       ],
       "desired_features": []
     },
@@ -70047,17 +70049,17 @@
       "top_complaints": [
         "搜索结果中未发现明确用户痛点"
       ],
-      "workarounds": [
-        "用临时 hack 绕过限制"
-      ],
+      "workarounds": [],
       "desired_features": []
     },
     {
       "term": "Claude Live Translation: Turn one phone into a two-way voice translator",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "用临时 hack 绕过限制"
+      ],
       "desired_features": []
     },
     {
@@ -70074,12 +70076,14 @@
         "缺少关键功能或支持"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "DeerFlow 2.0",
       "top_complaints": [
-        "难以控制输出，依赖精细 prompt"
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [],
       "desired_features": []
@@ -70087,7 +70091,7 @@
     {
       "term": "DeerFlow 2.0: Super",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [],
       "desired_features": []
@@ -70095,25 +70099,27 @@
     {
       "term": "DeerFlow 2.0: Super-agent harness orchestrates sub-agents memory and sandboxes",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "缺少关键功能或支持",
+        "如果只看 README 层面的公开信息，DeerFlow...",
+        "频繁出 bug，功能不稳定"
       ],
-      "workarounds": [],
+      "workarounds": [
+        "转向自托管或其他部署平台"
+      ],
       "desired_features": []
     },
     {
       "term": "DevRevenue",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "性能慢，响应延迟高"
       ],
-      "workarounds": [
-        "导出再导入的复制粘贴流程"
-      ],
+      "workarounds": [],
       "desired_features": []
     },
     {
       "term": "DevRevenue: Monetize Chrome extensions no backend needed",
       "top_complaints": [
-        "定价过高，流量上来后成本飙升"
+        "搜索结果中未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -70121,10 +70127,13 @@
     {
       "term": "DoTell",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "用户主动寻找替代方案",
+        "定价过高，流量上来后成本飙升"
       ],
       "workarounds": [],
-      "desired_features": []
+      "desired_features": [
+        "在寻找更好的工具方案"
+      ]
     },
     {
       "term": "DoTell: Endless canvas where AI maps out your ideas",
@@ -70137,8 +70146,7 @@
     {
       "term": "Gizo AI",
       "top_complaints": [
-        "用户主动寻找替代方案",
-        "缺少关键功能或支持"
+        "频繁出 bug，功能不稳定"
       ],
       "workarounds": [],
       "desired_features": [
@@ -70148,91 +70156,47 @@
     {
       "term": "Gizo AI: All",
       "top_complaints": [
-        "用户主动寻找替代方案",
-        "缺少关键功能或支持"
+        "Tavily 限流，暂无法获取用户痛点"
       ],
       "workarounds": [],
-      "desired_features": [
-        "在寻找更好的工具方案"
-      ]
+      "desired_features": []
     },
     {
       "term": "Gizo AI: All-in-one AI platform for websites, videos and dramas",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "Tavily 限流，暂无法获取用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "Graphify",
+      "term": "Skope: Give your AI agent taste in design",
       "top_complaints": [
-        "缺少关键功能或支持",
-        "- VSCode 安装失败（#374）：Graphify 原生是 Claude Code skill，在其他...",
-        "平台锁定，迁移困难"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "Graphify: Open source map of your codebase for coding agents",
+      "term": "Skope",
       "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "用户主动寻找替代方案"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
-      "desired_features": [
-        "在寻找更好的工具方案"
-      ]
-    },
-    {
-      "term": "Hum",
-      "top_complaints": [
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持",
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [],
-      "desired_features": [
-        "希望增加更完善的功能",
-        "在寻找更好的工具方案"
-      ]
+      "desired_features": []
     },
     {
       "term": "Hum: Let your agents talk to each other",
       "top_complaints": [
-        "使用体验差，令人沮丧",
-        "频繁出 bug，功能不稳定",
-        "难以控制输出，依赖精细 prompt"
+        "暂无明确用户抱怨，主要为学术/技术发布内容"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "Kelvin",
+      "term": "Hum",
       "top_complaints": [
-        "使用体验差，令人沮丧",
-        "平台锁定，迁移困难"
-      ],
-      "workarounds": [],
-      "desired_features": [
-        "在寻找更好的工具方案"
-      ]
-    },
-    {
-      "term": "Kelvin: Design circuit boards by hand or by prompt",
-      "top_complaints": [
-        "平台锁定，迁移困难"
-      ],
-      "workarounds": [
-        "手动逐步处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Lucebox",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "暂无明确用户抱怨，主要为学术/技术发布内容"
       ],
       "workarounds": [],
       "desired_features": []
@@ -70240,15 +70204,15 @@
     {
       "term": "Lucebox: Run your coding agents on a box under your desk",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "MiniCPM-o 5.5",
+      "term": "Lucebox",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -70256,15 +70220,23 @@
     {
       "term": "MiniCPM-o 5.5: Native full-duplex omni-modal agent model from OpenBMB",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "Notion Custom Blocks: Build AI",
+      "term": "MiniCPM-o 5.5",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "未发现明确用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "o 5.5: Native full",
+      "top_complaints": [
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -70272,15 +70244,15 @@
     {
       "term": "Notion Custom Blocks: Build AI-generated tools inside Notion pages",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "Omi TeamUp",
+      "term": "Notion Custom Blocks: Build AI",
       "top_complaints": [
-        "难以维护，技术债快速累积"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -70288,80 +70260,47 @@
     {
       "term": "Omi TeamUp: AI teammates with their own computer",
       "top_complaints": [
-        "缺少关键功能或支持",
-        "难以控制输出，依赖精细 prompt",
-        "频繁出 bug，功能不稳定"
-      ],
-      "workarounds": [
-        "转向自托管或其他部署平台",
-        "改用其他工具/平台"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Skope",
-      "top_complaints": [
-        "定价过高，流量上来后成本飙升",
-        "使用体验差，令人沮丧",
-        "缺少关键功能或支持"
-      ],
-      "workarounds": [
-        "用户用 Excel/表格手动处理"
-      ],
-      "desired_features": []
-    },
-    {
-      "term": "Skope: Give your AI agent taste in design",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "Spotyum",
+      "term": "Omi TeamUp",
       "top_complaints": [
-        "用户主动寻找替代方案"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "Spotyum: See food in video get name then order or cook",
+      "term": "Graphify: Open source map of your codebase for coding agents",
       "top_complaints": [
-        "使用体验差，令人沮丧"
-      ],
-      "workarounds": [],
-      "desired_features": [
-        "在寻找更好的工具方案"
-      ]
-    },
-    {
-      "term": "VM Bridge",
-      "top_complaints": [
-        "频繁出 bug，功能不稳定",
-        "学习曲线陡峭，上手困难"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "VM Bridge: Run Google Antigravity on cloud VMs",
+      "term": "Graphify",
       "top_complaints": [
-        "缺少关键功能或支持",
-        "频繁出 bug，功能不稳定"
+        "未发现明确用户痛点"
       ],
-      "workarounds": [
-        "手动逐步处理"
-      ],
-      "desired_features": [
-        "期望官方支持更多功能"
-      ]
+      "workarounds": [],
+      "desired_features": []
     },
     {
-      "term": "Xiaomi-Robotics-2",
+      "term": "Kelvin: Design circuit boards by hand or by prompt",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "未发现明确用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Kelvin",
+      "top_complaints": [
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -70369,23 +70308,15 @@
     {
       "term": "Xiaomi-Robotics-2: One AI model for 200+ real-world robot tasks",
       "top_complaints": [
-        "缺少关键功能或支持"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "ZipTwig",
+      "term": "Xiaomi-Robotics-2",
       "top_complaints": [
-        "用户主动寻找替代方案"
-      ],
-      "workarounds": [],
-      "desired_features": []
-    },
-    {
-      "term": "ZipTwig: Self",
-      "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -70393,15 +70324,23 @@
     {
       "term": "ZipTwig: Self-hosted short links on your own domain",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "mindmirror",
+      "term": "ZipTwig",
       "top_complaints": [
-        "搜索结果中未发现明确用户痛点"
+        "未发现明确用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "ZipTwig: Self",
+      "top_complaints": [
+        "未发现明确用户痛点"
       ],
       "workarounds": [],
       "desired_features": []
@@ -70409,24 +70348,49 @@
     {
       "term": "mindmirror: Mac notes app where your agent answers in the note",
       "top_complaints": [
-        "频繁出 bug，功能不稳定"
+        "未发现明确用户痛点"
       ],
-      "workarounds": [
-        "导出再导入的复制粘贴流程",
-        "手动逐步处理"
-      ],
+      "workarounds": [],
       "desired_features": []
     },
     {
-      "term": "o 5.5: Native full",
+      "term": "mindmirror",
       "top_complaints": [
-        "缺少关键功能或支持",
-        "定价过高，流量上来后成本飙升",
-        "频繁出 bug，功能不稳定"
+        "未发现明确用户痛点"
       ],
-      "workarounds": [
-        "转向自托管或其他部署平台"
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "VM Bridge: Run Google Antigravity on cloud VMs",
+      "top_complaints": [
+        "未发现明确用户痛点"
       ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "VM Bridge",
+      "top_complaints": [
+        "未发现明确用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Spotyum: See food in video get name then order or cook",
+      "top_complaints": [
+        "未发现明确用户痛点"
+      ],
+      "workarounds": [],
+      "desired_features": []
+    },
+    {
+      "term": "Spotyum",
+      "top_complaints": [
+        "未发现明确用户痛点"
+      ],
+      "workarounds": [],
       "desired_features": []
     }
   ]
